@@ -24,6 +24,10 @@ st.markdown(
     .stApp {
         background: radial-gradient(circle at top right, #0f172a 0%, #020617 100%);
     }
+    [data-testid="stSidebar"] {
+        background: linear-gradient(180deg, #0b1120 0%, #020617 100%) !important;
+        border-right: 1px solid rgba(56, 189, 248, 0.22);
+    }
     .kpi-card {
         background: rgba(15, 23, 42, 0.78);
         backdrop-filter: blur(12px);
@@ -190,35 +194,36 @@ with k4:
 st.write("")
 
 # --- MAIN TWO-COLUMN LAYOUT ---
-left_col, right_col = st.columns([1.05, 1.25], gap="large")
+# --- CENTERED FULL-WIDTH WARD MAP ---
+st.subheader("🗺️ Ward-Level Map")
+center_lat = clusters[0]["lat"] if clusters else 23.2599
+center_lon = clusters[0]["lon"] if clusters else 77.4126
+m = folium.Map(location=[center_lat, center_lon], zoom_start=9, tiles="OpenStreetMap")
 
-with left_col:
-    st.subheader("🗺️ Ward-Level Map")
-    center_lat = clusters[0]["lat"] if clusters else 23.2599
-    center_lon = clusters[0]["lon"] if clusters else 77.4126
-    m = folium.Map(location=[center_lat, center_lon], zoom_start=9, tiles="OpenStreetMap")
+for c, b in zip(clusters, briefs):
+    is_done = st.session_state["actions"].get(c["cluster_id"]) == "accepted"
+    color = "#22c55e" if is_done else ("#ef4444" if c["zombie_rate_pct"] >= 40 else "#f59e0b")
+    folium.CircleMarker(
+        location=[c["lat"], c["lon"]],
+        radius=max(10, min(26, c["size"] // 2)),
+        color=color,
+        fill=True,
+        fill_color=color,
+        fill_opacity=0.65,
+        popup=folium.Popup(
+            f"<b>{b['title_en']}</b><br>Tickets: {c['size']}<br>Zombie Rate: {c['zombie_rate_pct']}%",
+            max_width=260,
+        ),
+        tooltip=f"{c['district']} {c['ward']} ({c['size']} tickets)",
+    ).add_to(m)
 
-    for c, b in zip(clusters, briefs):
-        is_done = st.session_state["actions"].get(c["cluster_id"]) == "accepted"
-        color = "#22c55e" if is_done else ("#ef4444" if c["zombie_rate_pct"] >= 40 else "#f59e0b")
-        folium.CircleMarker(
-            location=[c["lat"], c["lon"]],
-            radius=max(10, min(26, c["size"] // 2)),
-            color=color,
-            fill=True,
-            fill_color=color,
-            fill_opacity=0.65,
-            popup=folium.Popup(
-                f"<b>{b['title_en']}</b><br>Tickets: {c['size']}<br>Zombie Rate: {c['zombie_rate_pct']}%",
-                max_width=260,
-            ),
-            tooltip=f"{c['district']} {c['ward']} ({c['size']} tickets)",
-        ).add_to(m)
+st_folium(m, use_container_width=True, height=340, returned_objects=[])
+st.caption("ℹ️ Only clusters with ≥ 5 complaints are plotted (K-anonymity guardrail).")
 
-    st_folium(m, width=None, height=480, returned_objects=[])
-    st.caption("ℹ️ Only clusters with ≥ 5 complaints are plotted (K-anonymity guardrail).")
+st.divider()
 
-with right_col:
+# --- UNIFIED FIELD ACTION REPORTS ---
+with st.container():
     st.subheader("📋 Field Action Reports")
     if not clusters:
         st.info("No systemic clusters (≥ 5 tickets) found for this filter.")
