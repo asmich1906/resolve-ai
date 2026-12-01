@@ -63,6 +63,41 @@ st.markdown(
         background: rgba(30, 41, 59, 0.75); padding: 9px 13px; border-radius: 8px;
         border-left: 3px solid #38bdf8; font-size: 0.88rem; margin: 6px 0; color: #e2e8f0;
     }
+    
+    /* Warm Low-Opacity Beige Glass Tiles for Inputs, Dropdowns & Buttons */
+    
+    div[data-baseweb="input"] > div,
+    div[data-baseweb="select"] > div,
+    div[data-baseweb="textarea"] > div,
+    .stTextInput input,
+    .stTextArea textarea {
+        background-color: rgba(245, 235, 220, 0.08) !important;
+        border: 1px solid rgba(245, 235, 220, 0.24) !important;
+        border-radius: 10px !important;
+        color: #f8fafc !important;
+        backdrop-filter: blur(8px);
+    }
+    div[data-baseweb="input"] > div:focus-within,
+    div[data-baseweb="textarea"] > div:focus-within {
+        border-color: rgba(245, 235, 220, 0.55) !important;
+        box-shadow: 0 0 0 1px rgba(245, 235, 220, 0.25) !important;
+    }
+    .stButton > button,
+    .stFormSubmitButton > button {
+        background: rgba(245, 235, 220, 0.11) !important;
+        border: 1px solid rgba(245, 235, 220, 0.30) !important;
+        color: #fef3c7 !important;
+        border-radius: 10px !important;
+        font-weight: 600 !important;
+        backdrop-filter: blur(8px);
+        transition: all 0.2s ease;
+    }
+    .stButton > button:hover,
+    .stFormSubmitButton > button:hover {
+        background: rgba(245, 235, 220, 0.20) !important;
+        border-color: rgba(245, 235, 220, 0.55) !important;
+        color: #ffffff !important;
+    }
     </style>
     """,
     unsafe_allow_html=True,
@@ -239,10 +274,10 @@ with st.container():
             else f"⚠️ {c['zombie_rate_pct']}% REOPENED IN 30 DAYS • {c['size']} TICKETS"
         )
 
-quotes_html = "".join(
+        quotes_html = "".join(
             f'<div class="quote-box">“{html.escape(str(q))}”</div>' for q in c["sample_complaints"][:3]
         )
-st.markdown(
+        st.markdown(
             f"""
             <div class="{card_cls}" role="region" aria-label="{html.escape(b['title_en'])}">
                 <span class="{badge_cls}">{badge_txt}</span>
@@ -259,12 +294,12 @@ st.markdown(
             unsafe_allow_html=True,
         )
 
-btn1, btn2 = st.columns(2)
-with btn1:
+        btn1, btn2 = st.columns(2)
+        with btn1:
             if st.button("✅ Accept & Log Action", key=f"acc_{cid}", use_container_width=True):
                 st.session_state["actions"][cid] = "accepted"
                 st.rerun()
-with btn2:
+        with btn2:
             if st.button("🚫 Mark False Alarm", key=f"fa_{cid}", use_container_width=True):
                 st.session_state["actions"][cid] = "false_alarm"
                 st.rerun()
