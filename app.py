@@ -117,6 +117,19 @@ st.markdown(
     [data-testid="stSelectbox"] svg {
         fill: #38bdf8 !important;
     }
+    /* Remove brownish outer border from Text Inputs, Password & Textarea */
+    [data-testid="stTextInputRootElement"],
+    [data-testid="stTextAreaRootElement"],
+    div[data-baseweb="base-input"] {
+        background-color: rgba(15, 23, 42, 0.85) !important;
+        border: 1px solid rgba(56, 189, 248, 0.28) !important;
+        border-radius: 12px !important;
+        box-shadow: none !important;
+    }
+    [data-testid="stTextInputRootElement"]:focus-within,
+    [data-testid="stTextAreaRootElement"]:focus-within {
+        border-color: #38bdf8 !important;
+    }
     </style>
     """,
     unsafe_allow_html=True,
