@@ -237,7 +237,7 @@ with right_col:
 quotes_html = "".join(
             f'<div class="quote-box">“{html.escape(str(q))}”</div>' for q in c["sample_complaints"][:3]
         )
-        st.markdown(
+    st.markdown(
             f"""
             <div class="{card_cls}" role="region" aria-label="{html.escape(b['title_en'])}">
                 <span class="{badge_cls}">{badge_txt}</span>
