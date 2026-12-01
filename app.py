@@ -66,36 +66,41 @@ st.markdown(
     
     /* Warm Low-Opacity Beige Glass Tiles for Inputs, Dropdowns & Buttons */
     
+/* KPI-Card Style (Deep Navy Glass + Cyan Border) for Sidebar Inputs & Buttons */
+
     div[data-baseweb="input"] > div,
     div[data-baseweb="select"] > div,
     div[data-baseweb="textarea"] > div,
     .stTextInput input,
     .stTextArea textarea {
-        background-color: rgba(245, 235, 220, 0.08) !important;
-        border: 1px solid rgba(245, 235, 220, 0.24) !important;
-        border-radius: 10px !important;
+        background: rgba(15, 23, 42, 0.78) !important;
+        backdrop-filter: blur(12px) !important;
+        -webkit-backdrop-filter: blur(12px) !important;
+        border: 1px solid rgba(56, 189, 248, 0.25) !important;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28) !important;
+        border-radius: 12px !important;
         color: #f8fafc !important;
-        backdrop-filter: blur(8px);
     }
     div[data-baseweb="input"] > div:focus-within,
     div[data-baseweb="textarea"] > div:focus-within {
-        border-color: rgba(245, 235, 220, 0.55) !important;
-        box-shadow: 0 0 0 1px rgba(245, 235, 220, 0.25) !important;
+        border-color: #38bdf8 !important;
+        box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.35) !important;
     }
     .stButton > button,
     .stFormSubmitButton > button {
-        background: rgba(245, 235, 220, 0.11) !important;
-        border: 1px solid rgba(245, 235, 220, 0.30) !important;
-        color: #fef3c7 !important;
-        border-radius: 10px !important;
+        background: rgba(15, 23, 42, 0.85) !important;
+        border: 1px solid rgba(56, 189, 248, 0.35) !important;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3) !important;
+        color: #38bdf8 !important;
+        border-radius: 12px !important;
         font-weight: 600 !important;
-        backdrop-filter: blur(8px);
+        backdrop-filter: blur(12px) !important;
         transition: all 0.2s ease;
     }
     .stButton > button:hover,
     .stFormSubmitButton > button:hover {
-        background: rgba(245, 235, 220, 0.20) !important;
-        border-color: rgba(245, 235, 220, 0.55) !important;
+        background: rgba(56, 189, 248, 0.14) !important;
+        border-color: #38bdf8 !important;
         color: #ffffff !important;
     }
     </style>
