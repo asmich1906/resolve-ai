@@ -166,9 +166,11 @@ with st.sidebar:
         os.environ["GEMINI_API_KEY"] = api_key.strip()
 
     district_filter = st.selectbox(
-        "ज़िला चुनें" if is_hi else "Your District",
-        ["All Districts", "Bhopal", "Sehore", "Vidisha", "Raisen"],
-    )
+            "ज़िला" if is_hi else "District",
+            ["Sehore", "Bhopal", "Vidisha", "Raisen"],
+            index=None,
+            placeholder="अपना ज़िला चुनें" if is_hi else "Select your district",
+        )
 
     st.divider()
     with st.form("sim_form", clear_on_submit=True):
@@ -180,12 +182,22 @@ with st.sidebar:
             "मोबाइल नंबर" if is_hi else "Mobile Number",
             placeholder="10 अंकों का नंबर (जैसे 9876543210)" if is_hi else "10-digit number (e.g., 9876543210)",
         )
-        sim_district = st.selectbox("ज़िला" if is_hi else "District", ["Sehore", "Bhopal", "Vidisha", "Raisen"])
+        sim_district = st.selectbox(
+            "ज़िला" if is_hi else "District",
+            ["Sehore", "Bhopal", "Vidisha", "Raisen"],
+            index=None,
+            placeholder="अपना ज़िला चुनें" if is_hi else "Select your district",
+        )
         sim_ward = st.text_input(
             "वार्ड" if is_hi else "Ward",
             placeholder="जैसे Ward-4" if is_hi else "e.g., Ward-4",
         )
-        sim_dept = st.selectbox("विभाग" if is_hi else "Department", ["MPPKVVCL", "PHE", "Urban Admin"])
+        sim_dept = st.selectbox(
+            "विभाग" if is_hi else "Department",
+            ["MPPKVVCL", "PHE", "Urban Admin"],
+            index=None,
+            placeholder="संबंधित विभाग चुनें" if is_hi else "Select department",
+        )
         sim_text = st.text_area(
             "शिकायत का विवरण" if is_hi else "Complaint Description",
             placeholder="अपनी समस्या विस्तार से लिखें (जैसे: शाम 6 बजे के बाद वोल्टेज कम हो जाता है और हैंडपंप की मोटर जल गई है)..."
