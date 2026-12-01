@@ -228,9 +228,27 @@ prevented_repeats = sum(
 )
 rii_score = round(max(0.0, 100.0 - data["zombie_reemergence_pct"] + (accepted_count * 4.5)), 1)
 
+# --- HEADER & TOP-RIGHT LANGUAGE TOGGLE ---
+if "is_hi" not in st.session_state:
+    st.session_state["is_hi"] = False
+
+hdr_col, toggle_col = st.columns([6, 1.3])
+with toggle_col:
+    btn_label = "🌐 English" if st.session_state["is_hi"] else "🌐 हिंदी"
+    if st.button(btn_label, key="lang_toggle", use_container_width=True):
+        st.session_state["is_hi"] = not st.session_state["is_hi"]
+        st.rerun()
+
+is_hi = st.session_state["is_hi"]
+
+with hdr_col:
+    st.title("🛡️ Resolve.AI — " + ("मूल-कारण विश्लेषण डैशबोर्ड" if is_hi else "Root-Cause Intelligence Dashboard"))
+    st.caption(
+        "सीएम हेल्पलाइन 181: टिकट रूटिंग से प्रणालीगत समाधान की ओर (K-Anonymity ≥ 5)"
+        if is_hi
+        else "Shifting CM Helpline 181 from Ticket Routing to Systemic Failure Epidemiology (K-Anonymity ≥ 5)"
+    )
 # --- HEADER & KPIs ---
-st.title("🛡️ Resolve.AI — Root-Cause Intelligence Dashboard")
-st.caption("Shifting CM Helpline 181 from Ticket Routing to Systemic Failure Epidemiology (K-Anonymity ≥ 5)")
 
 k1, k2, k3, k4 = st.columns(4)
 with k1:
