@@ -69,7 +69,7 @@ with st.sidebar:
     st.title("🛡️ Resolve.AI")
     st.caption("Systemic Root-Cause Engine • CM Helpline 181")
 
-    api_key = st.text_input("Gemini API Key (Optional)", type="password", placeholder="AIzaSy...")
+    api_key = st.text_input("API Key", type="password", placeholder="AIzaSy...")
     if api_key:
         os.environ["GEMINI_API_KEY"] = api_key.strip()
 
@@ -184,7 +184,7 @@ st.write("")
 left_col, right_col = st.columns([1.05, 1.25], gap="large")
 
 with left_col:
-    st.subheader("🗺️ Ward-Level Hotspot Map (Privacy-Preserved)")
+    st.subheader("🗺️ Ward-Level Map")
     center_lat = clusters[0]["lat"] if clusters else 23.2599
     center_lon = clusters[0]["lon"] if clusters else 77.4126
     m = folium.Map(location=[center_lat, center_lon], zoom_start=9, tiles="OpenStreetMap")
@@ -210,7 +210,7 @@ with left_col:
     st.caption("ℹ️ Only clusters with ≥ 5 complaints are plotted (K-anonymity guardrail).")
 
 with right_col:
-    st.subheader("📋 Officer Diagnostic Briefs (SOP-Grounded)")
+    st.subheader("📋 Field Action Reports")
     if not clusters:
         st.info("No systemic clusters (≥ 5 tickets) found for this filter.")
 
