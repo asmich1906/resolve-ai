@@ -171,16 +171,26 @@ with st.sidebar:
     )
 
     st.divider()
-    st.subheader("📲 " + ("लाइव 181 शिकायत सिम्युलेटर" if is_hi else "Live 181 Complaint Simulator"))
     with st.form("sim_form", clear_on_submit=True):
-        sim_name = st.text_input("नागरिक का नाम" if is_hi else "Citizen Name", value="Ramesh Verma")
-        sim_phone = st.text_input("मोबाइल नंबर" if is_hi else "Mobile Number", value="9876543210")
+        sim_name = st.text_input(
+            "नागरिक का नाम" if is_hi else "Citizen Name",
+            placeholder="उदा. रमेश वर्मा" if is_hi else "e.g., Ramesh Verma",
+        )
+        sim_phone = st.text_input(
+            "मोबाइल नंबर" if is_hi else "Mobile Number",
+            placeholder="10 अंकों का नंबर (जैसे 9876543210)" if is_hi else "10-digit number (e.g., 9876543210)",
+        )
         sim_district = st.selectbox("ज़िला" if is_hi else "District", ["Sehore", "Bhopal", "Vidisha", "Raisen"])
-        sim_ward = st.text_input("वार्ड" if is_hi else "Ward", value="Ward-4")
+        sim_ward = st.text_input(
+            "वार्ड" if is_hi else "Ward",
+            placeholder="जैसे Ward-4" if is_hi else "e.g., Ward-4",
+        )
         sim_dept = st.selectbox("विभाग" if is_hi else "Department", ["MPPKVVCL", "PHE", "Urban Admin"])
         sim_text = st.text_area(
             "शिकायत का विवरण" if is_hi else "Complaint Description",
-            value="Voltage drops sharply after 6pm and the handpump motor burned out again, my mobile number is 9876543210.",
+            placeholder="अपनी समस्या विस्तार से लिखें (जैसे: शाम 6 बजे के बाद वोल्टेज कम हो जाता है और हैंडपंप की मोटर जल गई है)..."
+            if is_hi
+            else "Describe your issue clearly (e.g., Voltage drops after 6pm and handpump motor burned out)...",
         )
         submitted = st.form_submit_button("शिकायत दर्ज करें" if is_hi else "Submit Complaint")
 
