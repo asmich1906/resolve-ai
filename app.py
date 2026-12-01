@@ -144,33 +144,45 @@ def load_pipeline(file_mtime: float, api_key_hash: str) -> dict:
 if "actions" not in st.session_state:
     st.session_state["actions"] = {}  # cluster_id -> "accepted" | "false_alarm"
 
+if "is_hi" not in st.session_state:
+    st.session_state["is_hi"] = False
+is_hi = st.session_state["is_hi"]
+
 # --- SIDEBAR ---
 with st.sidebar:
     st.title("🛡️ Resolve.AI")
-    st.caption("Systemic Root-Cause Engine • CM Helpline 181")
+    st.caption(
+        "सीएम हेल्पलाइन 181 • स्मार्ट शिकायत समाधान AI"
+        if is_hi
+        else "Root-Cause Intelligence AI • CM Helpline 181"
+    )
 
-    api_key = st.text_input("API Key", type="password", placeholder="AIzaSy...")
+    api_key = st.text_input(
+        "एपीआई कुंजी (API Key)" if is_hi else "API Key",
+        type="password",
+        placeholder="AIzaSy...",
+    )
     if api_key:
         os.environ["GEMINI_API_KEY"] = api_key.strip()
 
     district_filter = st.selectbox(
-        "Filter District",
+        "ज़िला चुनें" if is_hi else "Your District",
         ["All Districts", "Bhopal", "Sehore", "Vidisha", "Raisen"],
     )
 
     st.divider()
-    st.subheader("📲 Live 181 Ticket Simulator")
+    st.subheader("📲 " + ("लाइव 181 शिकायत सिम्युलेटर" if is_hi else "Live 181 Complaint Simulator"))
     with st.form("sim_form", clear_on_submit=True):
-        sim_name = st.text_input("Citizen Name", value="Ramesh Verma")
-        sim_phone = st.text_input("Mobile Number", value="9876543210")
-        sim_district = st.selectbox("District", ["Sehore", "Bhopal", "Vidisha", "Raisen"])
-        sim_ward = st.text_input("Ward", value="Ward-4")
-        sim_dept = st.selectbox("Department", ["MPPKVVCL", "PHE", "Urban Admin"])
+        sim_name = st.text_input("नागरिक का नाम" if is_hi else "Citizen Name", value="Ramesh Verma")
+        sim_phone = st.text_input("मोबाइल नंबर" if is_hi else "Mobile Number", value="9876543210")
+        sim_district = st.selectbox("ज़िला" if is_hi else "District", ["Sehore", "Bhopal", "Vidisha", "Raisen"])
+        sim_ward = st.text_input("वार्ड" if is_hi else "Ward", value="Ward-4")
+        sim_dept = st.selectbox("विभाग" if is_hi else "Department", ["MPPKVVCL", "PHE", "Urban Admin"])
         sim_text = st.text_area(
-            "Complaint Description (English)",
+            "शिकायत का विवरण" if is_hi else "Complaint Description",
             value="Voltage drops sharply after 6pm and the handpump motor burned out again, my mobile number is 9876543210.",
         )
-        submitted = st.form_submit_button("Submit & Run Privacy Gate")
+        submitted = st.form_submit_button("शिकायत दर्ज करें" if is_hi else "Submit Complaint")
 
     if submitted and sim_text.strip():
         coords = {
@@ -243,23 +255,23 @@ is_hi = st.session_state["is_hi"]
 
 with hdr_col:
     # --- Headers and KPIs --- #
-    st.title("🛡️ Resolve.AI — " + ("मूल-कारण विश्लेषण डैशबोर्ड" if is_hi else "Root-Cause Intelligence Dashboard"))
+    st.title("🛡️ Resolve.AI — " + ("मूल-कारण विश्लेषण AI" if is_hi else "Root-Cause Intelligence AI"))
     st.caption(
-        "सीएम हेल्पलाइन 181: टिकट रूटिंग से प्रणालीगत समाधान की ओर (K-Anonymity ≥ 5)"
+        "सीएम हेल्पलाइन 181: हर आवाज़ की सुनवाई, हर शिकायत का समाधान"
         if is_hi
-        else "Shifting CM Helpline 181 from Ticket Routing to Systemic Failure Epidemiology (K-Anonymity ≥ 5)"
+        else "CM Helpline 181: Every Voice Heard, Every Complaint Resolved"
     )
 
 k1, k2, k3, k4 = st.columns(4)
 with k1:
     st.markdown(
-        f'<div class="kpi-card"><div class="kpi-label">{"कुल शिकायतों का विश्लेषण" if is_hi else "Total Grievances Analyzed"}</div>'
+        f'<div class="kpi-card"><div class="kpi-label">{"कुल जाँची गई शिकायतें" if is_hi else "Total Complaints Checked"}</div>'
         f'<div class="kpi-val">{data["complaints"]}</div></div>',
         unsafe_allow_html=True,
     )
 with k2:
     st.markdown(
-        f'<div class="kpi-card"><div class="kpi-label">{"सक्रिय समस्या क्लस्टर" if is_hi else "Active Systemic Clusters"}</div>'
+        f'<div class="kpi-card"><div class="kpi-label">{"प्रमुख समस्या क्षेत्र" if is_hi else "Major Problem Areas"}</div>'
         f'<div class="kpi-val">{len(clusters)}</div></div>',
         unsafe_allow_html=True,
     )
@@ -271,7 +283,7 @@ with k3:
     )
 with k4:
     st.markdown(
-        f'<div class="kpi-card"><div class="kpi-label">{"रोकी गई दोहराव शिकायतें" if is_hi else "Repeat Tickets Prevented"}</div>'
+        f'<div class="kpi-card"><div class="kpi-label">{"रोकी गई पुनरावृत्त शिकायतें" if is_hi else "Repeated Complaints Prevented"}</div>'
         f'<div class="kpi-val">{prevented_repeats}</div></div>',
         unsafe_allow_html=True,
     )
@@ -296,15 +308,18 @@ for c, b in zip(clusters, briefs):
         fill_color=color,
         fill_opacity=0.65,
         popup=folium.Popup(
-            f"<b>{b['title_en']}</b><br>Tickets: {c['size']}<br>Zombie Rate: {c['zombie_rate_pct']}%",
+            f"<b>{b['title_en']}</b><br>Complaints: {c['size']}<br>Reopened Rate: {c['zombie_rate_pct']}%",
             max_width=260,
         ),
-        tooltip=f"{c['district']} {c['ward']} ({c['size']} tickets)",
+        tooltip=f"{c['district']} {c['ward']} ({c['size']} complaints)",
     ).add_to(m)
 
 st_folium(m, use_container_width=True, height=340, returned_objects=[])
-st.caption("ℹ️ Only clusters with ≥ 5 complaints are plotted (K-anonymity guardrail).")
-
+st.caption(
+    "ℹ️ यह नक्शा 5 से अधिक बार-बार आने वाली शिकायतों वाले क्षेत्रों को दिखाता है।"
+    if is_hi
+    else "ℹ️ Highlights areas with 5+ repeated complaints."
+)
 st.divider()
 
 # --- UNIFIED FIELD ACTION REPORTS ---
@@ -324,7 +339,7 @@ with st.container():
             else (
                 f"⚠️ 30 दिनों में {c['zombie_rate_pct']}% पुनः खुलीं • {c['size']} शिकायतें"
                 if is_hi
-                else f"⚠️ {c['zombie_rate_pct']}% REOPENED IN 30 DAYS • {c['size']} TICKETS"
+                else f"⚠️ {c['zombie_rate_pct']}% REOPENED IN 30 DAYS • {c['size']} COMPLAINTS"
             )
         )
         title_txt = b.get("title_hi", b["title_en"]) if is_hi else b["title_en"]
@@ -337,12 +352,12 @@ with st.container():
             <div class="{card_cls}" role="region" aria-label="{html.escape(b['title_en'])}">
                 <span class="{badge_cls}">{badge_txt}</span>
                 <h4 style="margin:10px 0 4px 0;">{title_txt}</h4>
-                <div style="color:#94a3b8; font-size:0.9rem; margin-bottom:10px;"><b>{"प्रभावित संसाधन:" if is_hi else "Affected Asset:"}</b> {b['affected_asset']} • <b>Location:</b> {c['district']} ({c['ward']})</div>
-                <p style="font-size:0.92rem;"><b>{"मूल कारण:" if is_hi else "Root Cause:"}</b> {b['root_cause_analysis']}</p>
-                <p style="font-size:0.9rem; color:#38bdf8;"><b>{"अंतर-विभागीय संबंध:" if is_hi else "Cross-Dept Link:"}</b> {b['cross_dept_link']}</p>
-                <div style="margin:8px 0;"><b>{"नागरिकों की शिकायतें:" if is_hi else "Anonymized Citizen Evidence:"}</b>{quotes_html}</div>
+                <div style="color:#94a3b8; font-size:0.9rem; margin-bottom:10px;"><b>{"प्रभावित क्षेत्र:" if is_hi else "Affected Area:"}</b> {b['affected_asset']} • <b>{"स्थान:" if is_hi else "Location:"}</b> {c['district']} ({c['ward']})</div>
+                <p style="font-size:0.92rem;"><b>{"असली कारण:" if is_hi else "Root Cause:"}</b> {b['root_cause_analysis']}</p>
+                <p style="font-size:0.9rem; color:#38bdf8;"><b>{"जुड़े हुए विभाग:" if is_hi else "Related Departments:"}</b> {b['cross_dept_link']}</p>
+                <div style="margin:8px 0;"><b>{"नागरिकों की शिकायतें:" if is_hi else "Citizens Reported Complaints:"}</b>{quotes_html}</div>
                 <p style="font-size:0.92rem; background:#0f172a; padding:10px; border-radius:8px; border:1px solid #334155;">
-                    <b>📌 {"अनुशंसित SOP कार्रवाई:" if is_hi else "Recommended SOP Action:"}</b> {b['recommended_sop_action']}
+                    <b>📌 {"ज़रूरी कार्रवाई:" if is_hi else "Required Action Plan:"}</b> {b['recommended_sop_action']}
                 </p>
             </div>
             """,
