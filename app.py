@@ -242,36 +242,36 @@ with toggle_col:
 is_hi = st.session_state["is_hi"]
 
 with hdr_col:
+    # --- Headers and KPIs --- #
     st.title("🛡️ Resolve.AI — " + ("मूल-कारण विश्लेषण डैशबोर्ड" if is_hi else "Root-Cause Intelligence Dashboard"))
     st.caption(
         "सीएम हेल्पलाइन 181: टिकट रूटिंग से प्रणालीगत समाधान की ओर (K-Anonymity ≥ 5)"
         if is_hi
         else "Shifting CM Helpline 181 from Ticket Routing to Systemic Failure Epidemiology (K-Anonymity ≥ 5)"
     )
-# --- HEADER & KPIs ---
 
 k1, k2, k3, k4 = st.columns(4)
 with k1:
     st.markdown(
-        f'<div class="kpi-card"><div class="kpi-label">Total Grievances Analyzed</div>'
+        f'<div class="kpi-card"><div class="kpi-label">{"कुल शिकायतों का विश्लेषण" if is_hi else "Total Grievances Analyzed"}</div>'
         f'<div class="kpi-val">{data["complaints"]}</div></div>',
         unsafe_allow_html=True,
     )
 with k2:
     st.markdown(
-        f'<div class="kpi-card"><div class="kpi-label">Active Systemic Clusters</div>'
+        f'<div class="kpi-card"><div class="kpi-label">{"सक्रिय समस्या क्लस्टर" if is_hi else "Active Systemic Clusters"}</div>'
         f'<div class="kpi-val">{len(clusters)}</div></div>',
         unsafe_allow_html=True,
     )
 with k3:
     st.markdown(
-        f'<div class="kpi-card"><div class="kpi-label">Resolution Integrity Index (RII)</div>'
+        f'<div class="kpi-card"><div class="kpi-label">{"समाधान गुणवत्ता सूचकांक (RII)" if is_hi else "Resolution Integrity Index (RII)"}</div>'
         f'<div class="kpi-val">{rii_score}%</div></div>',
         unsafe_allow_html=True,
     )
 with k4:
     st.markdown(
-        f'<div class="kpi-card"><div class="kpi-label">Repeat Tickets Prevented</div>'
+        f'<div class="kpi-card"><div class="kpi-label">{"रोकी गई दोहराव शिकायतें" if is_hi else "Repeat Tickets Prevented"}</div>'
         f'<div class="kpi-val">{prevented_repeats}</div></div>',
         unsafe_allow_html=True,
     )
@@ -280,8 +280,7 @@ st.write("")
 
 # --- MAIN TWO-COLUMN LAYOUT ---
 # --- CENTERED FULL-WIDTH WARD MAP ---
-st.subheader("🗺️ Ward-Level Map")
-center_lat = clusters[0]["lat"] if clusters else 23.2599
+st.subheader("🗺️ " + ("वार्ड-स्तरीय मानचित्र" if is_hi else "Ward-Level Map"))center_lat = clusters[0]["lat"] if clusters else 23.2599
 center_lon = clusters[0]["lon"] if clusters else 77.4126
 m = folium.Map(location=[center_lat, center_lon], zoom_start=9, tiles="OpenStreetMap")
 
@@ -309,9 +308,9 @@ st.divider()
 
 # --- UNIFIED FIELD ACTION REPORTS ---
 with st.container():
-    st.subheader("📋 Field Action Reports")
+    st.subheader("📋 " + ("फील्ड एक्शन रिपोर्ट" if is_hi else "Field Action Reports"))
     if not clusters:
-        st.info("No systemic clusters (≥ 5 tickets) found for this filter.")
+        st.info("इस फ़िल्टर के लिए कोई क्लस्टर (≥ 5 शिकायतें) नहीं मिला।" if is_hi else "No systemic clusters (≥ 5 tickets) found for this filter.")
 
     for c, b in zip(clusters, briefs):
         cid = c["cluster_id"]
@@ -319,10 +318,15 @@ with st.container():
         card_cls = "diag-card resolved" if action_state == "accepted" else "diag-card"
         badge_cls = "badge-green" if action_state == "accepted" else "badge-red"
         badge_txt = (
-            "✅ PREVENTIVE ACTION LOGGED"
+            ("✅ निवारक कार्रवाई दर्ज की गई" if is_hi else "✅ PREVENTIVE ACTION LOGGED")
             if action_state == "accepted"
-            else f"⚠️ {c['zombie_rate_pct']}% REOPENED IN 30 DAYS • {c['size']} TICKETS"
+            else (
+                f"⚠️ 30 दिनों में {c['zombie_rate_pct']}% पुनः खुलीं • {c['size']} शिकायतें"
+                if is_hi
+                else f"⚠️ {c['zombie_rate_pct']}% REOPENED IN 30 DAYS • {c['size']} TICKETS"
+            )
         )
+        title_txt = b.get("title_hi", b["title_en"]) if is_hi else b["title_en"]
 
         quotes_html = "".join(
             f'<div class="quote-box">“{html.escape(str(q))}”</div>' for q in c["sample_complaints"][:3]
@@ -331,13 +335,13 @@ with st.container():
             f"""
             <div class="{card_cls}" role="region" aria-label="{html.escape(b['title_en'])}">
                 <span class="{badge_cls}">{badge_txt}</span>
-                <h4 style="margin:10px 0 4px 0;">{b['title_en']}</h4>
-                <div style="color:#94a3b8; font-size:0.9rem; margin-bottom:10px;"><b>Affected Asset:</b> {b['affected_asset']} • <b>Location:</b> {c['district']} ({c['ward']})</div>
-                <p style="font-size:0.92rem;"><b>Root Cause:</b> {b['root_cause_analysis']}</p>
-                <p style="font-size:0.9rem; color:#38bdf8;"><b>Cross-Dept Link:</b> {b['cross_dept_link']}</p>
-                <div style="margin:8px 0;"><b>Anonymized Citizen Evidence:</b>{quotes_html}</div>
+                <h4 style="margin:10px 0 4px 0;">{b['title_txt']}</h4>
+                <div style="color:#94a3b8; font-size:0.9rem; margin-bottom:10px;"><b>{"प्रभावित संसाधन:" if is_hi else "Affected Asset:"}</b> {b['affected_asset']} • <b>Location:</b> {c['district']} ({c['ward']})</div>
+                <p style="font-size:0.92rem;"><b>{"मूल कारण:" if is_hi else "Root Cause:"}</b> {b['root_cause_analysis']}</p>
+                <p style="font-size:0.9rem; color:#38bdf8;"><b>{"अंतर-विभागीय संबंध:" if is_hi else "Cross-Dept Link:"}</b> {b['cross_dept_link']}</p>
+                <div style="margin:8px 0;"><b>{"नागरिकों की शिकायतें:" if is_hi else "Anonymized Citizen Evidence:"}</b>{quotes_html}</div>
                 <p style="font-size:0.92rem; background:#0f172a; padding:10px; border-radius:8px; border:1px solid #334155;">
-                    <b>📌 Recommended SOP Action:</b> {b['recommended_sop_action']}
+                    <b>📌 {"अनुशंसित SOP कार्रवाई:" if is_hi else "Recommended SOP Action:"}</b> {b['recommended_sop_action']}
                 </p>
             </div>
             """,
