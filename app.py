@@ -280,7 +280,8 @@ st.write("")
 
 # --- MAIN TWO-COLUMN LAYOUT ---
 # --- CENTERED FULL-WIDTH WARD MAP ---
-st.subheader("🗺️ " + ("वार्ड-स्तरीय मानचित्र" if is_hi else "Ward-Level Map"))center_lat = clusters[0]["lat"] if clusters else 23.2599
+st.subheader("🗺️ " + ("वार्ड-स्तरीय मानचित्र" if is_hi else "Ward-Level Map"))
+center_lat = clusters[0]["lat"] if clusters else 23.2599
 center_lon = clusters[0]["lon"] if clusters else 77.4126
 m = folium.Map(location=[center_lat, center_lon], zoom_start=9, tiles="OpenStreetMap")
 
@@ -335,7 +336,7 @@ with st.container():
             f"""
             <div class="{card_cls}" role="region" aria-label="{html.escape(b['title_en'])}">
                 <span class="{badge_cls}">{badge_txt}</span>
-                <h4 style="margin:10px 0 4px 0;">{b['title_txt']}</h4>
+                <h4 style="margin:10px 0 4px 0;">{title_txt}</h4>
                 <div style="color:#94a3b8; font-size:0.9rem; margin-bottom:10px;"><b>{"प्रभावित संसाधन:" if is_hi else "Affected Asset:"}</b> {b['affected_asset']} • <b>Location:</b> {c['district']} ({c['ward']})</div>
                 <p style="font-size:0.92rem;"><b>{"मूल कारण:" if is_hi else "Root Cause:"}</b> {b['root_cause_analysis']}</p>
                 <p style="font-size:0.9rem; color:#38bdf8;"><b>{"अंतर-विभागीय संबंध:" if is_hi else "Cross-Dept Link:"}</b> {b['cross_dept_link']}</p>
