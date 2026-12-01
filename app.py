@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import html
 import os
 from datetime import datetime
 from pathlib import Path
@@ -19,36 +20,44 @@ st.set_page_config(
 
 st.markdown(
     """
-    <style>
+<style>
+    .stApp {
+        background: radial-gradient(circle at top right, #0f172a 0%, #020617 100%);
+    }
     .kpi-card {
-        background: #0f172a;
-        border: 1px solid #1e293b;
-        border-radius: 12px;
-        padding: 16px 20px;
+        background: rgba(15, 23, 42, 0.78);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(56, 189, 248, 0.25);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        border-radius: 14px;
+        padding: 18px 20px;
         color: #f8fafc;
     }
-    .kpi-label { font-size: 0.85rem; color: #94a3b8; margin-bottom: 4px; }
-    .kpi-val { font-size: 1.8rem; font-weight: 700; color: #38bdf8; }
+    .kpi-label { font-size: 0.85rem; color: #cbd5e1; margin-bottom: 4px; letter-spacing: 0.3px; }
+    .kpi-val { font-size: 1.85rem; font-weight: 700; color: #38bdf8; }
     .diag-card {
-        background: #111827;
+        background: rgba(17, 24, 39, 0.82);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(148, 163, 184, 0.18);
         border-left: 5px solid #ef4444;
-        border-radius: 10px;
-        padding: 18px;
+        border-radius: 12px;
+        padding: 20px;
         margin-bottom: 16px;
-        color: #f1f5f9;
+        color: #f8fafc;
     }
-    .diag-card.resolved { border-left-color: #22c55e; opacity: 0.88; }
+    .diag-card.resolved { border-left-color: #22c55e; opacity: 0.92; }
     .badge-red {
-        background: #7f1d1d; color: #fecaca; padding: 3px 10px;
+        background: #991b1b; color: #fef2f2; padding: 4px 12px;
         border-radius: 999px; font-size: 0.78rem; font-weight: 600;
     }
     .badge-green {
-        background: #14532d; color: #bbf7d0; padding: 3px 10px;
+        background: #166534; color: #f0fdf4; padding: 4px 12px;
         border-radius: 999px; font-size: 0.78rem; font-weight: 600;
     }
     .quote-box {
-        background: #1e293b; padding: 8px 12px; border-radius: 6px;
-        font-size: 0.86rem; margin: 5px 0; color: #cbd5e1;
+        background: rgba(30, 41, 59, 0.75); padding: 9px 13px; border-radius: 8px;
+        border-left: 3px solid #38bdf8; font-size: 0.88rem; margin: 6px 0; color: #e2e8f0;
     }
     </style>
     """,
@@ -225,12 +234,12 @@ with right_col:
             else f"⚠️ {c['zombie_rate_pct']}% REOPENED IN 30 DAYS • {c['size']} TICKETS"
         )
 
-        quotes_html = "".join(
-            f'<div class="quote-box">“{q}”</div>' for q in c["sample_complaints"][:3]
+quotes_html = "".join(
+            f'<div class="quote-box">“{html.escape(str(q))}”</div>' for q in c["sample_complaints"][:3]
         )
         st.markdown(
             f"""
-            <div class="{card_cls}">
+            <div class="{card_cls}" role="region" aria-label="{html.escape(b['title_en'])}">
                 <span class="{badge_cls}">{badge_txt}</span>
                 <h4 style="margin:10px 0 4px 0;">{b['title_en']}</h4>
                 <div style="color:#94a3b8; font-size:0.9rem; margin-bottom:10px;"><b>Affected Asset:</b> {b['affected_asset']} • <b>Location:</b> {c['district']} ({c['ward']})</div>
