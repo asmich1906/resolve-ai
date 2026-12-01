@@ -255,11 +255,11 @@ st.markdown(
         )
 
 btn1, btn2 = st.columns(2)
-    with btn1:
+with btn1:
             if st.button("✅ Accept & Log Action", key=f"acc_{cid}", use_container_width=True):
                 st.session_state["actions"][cid] = "accepted"
                 st.rerun()
-        with btn2:
+with btn2:
             if st.button("🚫 Mark False Alarm", key=f"fa_{cid}", use_container_width=True):
                 st.session_state["actions"][cid] = "false_alarm"
                 st.rerun()
