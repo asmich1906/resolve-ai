@@ -103,6 +103,20 @@ st.markdown(
         border-color: #38bdf8 !important;
         color: #ffffff !important;
     }
+    
+    /* Remove remaining brownish-grey tint from Select Dropdowns & Form Container */
+    
+    [data-testid="stSelectbox"] > div > div,
+    [data-testid="stSelectbox"] div[data-baseweb="select"] > div,
+    [data-testid="stForm"] {
+        background-color: rgba(15, 23, 42, 0.85) !important;
+        border: 1px solid rgba(56, 189, 248, 0.28) !important;
+        border-radius: 12px !important;
+        color: #f8fafc !important;
+    }
+    [data-testid="stSelectbox"] svg {
+        fill: #38bdf8 !important;
+    }
     </style>
     """,
     unsafe_allow_html=True,
