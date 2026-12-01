@@ -1,0 +1,137 @@
+MP CM HELPLINE 181 & LOK SEVA GUARANTEE — OPERATIONAL SOP
+Public Health Engineering (PHE / Water), MPPKVVCL (Energy), Urban Administration (Roads)
+Applies to Bhopal, Vidisha, Sehore, and Raisen. Desk rules for ticket handling, closure, and escalation.
+
+================================================================================
+1. HOW A 181 TICKET MOVES
+================================================================================
+
+1.1 Registration
+- Every call, app, or portal complaint gets a ticket_id at the time of registration.
+- Mandatory fields: timestamp, citizen_name, phone, district, ward, department, complaint_text.
+- Lat/lon is captured from the citizen pin or ward centroid when the caller cannot share a pin.
+- The citizen is told the ticket number and the Lok Seva time limit for that service in the same call.
+
+1.2 Assignment
+- The ticket is pushed to the district nodal officer of the mapped department within 4 working hours.
+- Wrong-department tickets are transferred the same day. The clock does not restart after a transfer.
+- Ward officer acknowledges the ticket in the 181 dashboard before the first working day ends.
+
+1.3 Resolution and citizen feedback
+- Department marks the ticket ready for closure only after the field action is done and noted.
+- The 181 cell calls the citizen back. Closure status is set only from that feedback:
+    Satisfactory Closed  — citizen confirms the problem is fixed.
+    Unsatisfactory       — citizen says it is not fixed. Ticket reopens the same day.
+    Closed               — duplicate, or citizen withdrew, with a written reason. Not a success.
+- A ticket is never marked Satisfactory Closed from the department's own remark alone.
+- closure_date is the date the citizen feedback is recorded. Open and In Progress tickets have no closure_date.
+- Two failed feedback calls: ticket stays open and escalates to the district 181 cell. It is not auto-closed.
+
+1.4 Escalation ladder
+- Level 1: Ward / field officer, inside the service timeline below.
+- Level 2: District nodal officer, on the day the timeline is breached or feedback is Unsatisfactory.
+- Level 3: District Collector 181 review, if still open 48 hours after Level 2 or if a hotspot rule fires.
+- Level 4: Department head (Engineer-in-Chief PHE / regional MPPKVVCL CE / Commissioner Urban Admin).
+
+================================================================================
+2. PHE (WATER) — LOK SEVA SERVICE TIMELINES
+================================================================================
+
+Service                                      Timeline          Clock starts
+--------------------------------------------------------------------------------
+Public handpump / tap not working            7 days            registration
+Public handpump motor replacement            15 days           registration
+Pipeline leak, supply still partially on     3 days            registration
+Water pipe burst / supply fully off          24 hours          registration
+Contaminated or muddy water                  24 hours          registration
+Tanker request where supply is off           12 hours          registration
+Low pressure, same ward, no burst reported   3 days            registration
+
+2.1 Handpump and motor
+- A burnt public handpump motor is a PHE asset failure until voltage test says otherwise.
+- If the citizen reports burnout after 6pm, or that the motor burns only in the evening peak, PHE informs MPPKVVCL the same day and both tickets stay linked. PHE still restores water (repair or tanker) inside the water timeline. Voltage rectification follows the MPPKVVCL clock.
+- Replacing the motor without a voltage check, then closing the ticket, is not a valid resolution when the complaint says the burnout happens after 6pm.
+
+2.2 Pipe burst
+- Isolate the line, inform the ward, and restore supply or send tankers within 24 hours.
+- Record whether the burst is next to fresh excavation. If road digging was underway in that ward, apply Rule 5.2.
+
+================================================================================
+3. MPPKVVCL (ENERGY) — LOK SEVA SERVICE TIMELINES
+================================================================================
+
+Service                                      Timeline          Clock starts
+--------------------------------------------------------------------------------
+No supply, urban (fuse-off / LT fault)       4 hours           registration
+No supply, rural                             24 hours          registration
+Distribution transformer failed, urban      48 hours          registration
+Distribution transformer failed, rural      72 hours          registration
+Low voltage / fluctuation                    inspect 24 hours, rectify 7 days
+Meter or billing dispute                     7 days            registration
+Dangerous line, sparking, pole leaning       attend 4 hours    registration
+
+3.1 Evening peak and motor burnout
+- Complaints that supply drops or a handpump/motor burns after 6pm are voltage complaints, not a one-off fuse call.
+- The field report must include a peak-load (after 18:00) voltage reading on that feeder.
+- One Satisfactory Closed ticket does not clear the feeder. The closure is valid only if the citizen confirms the motor runs through the next evening peak, or a new motor was installed and the voltage reading is within limits.
+- Hotspot: 5 or more "burnout after 6pm" complaints in the same ward within 30 days → feeder-level action and Collector review. Closing them one by one as Satisfactory, without a feeder reading, is a defective closure.
+
+================================================================================
+4. URBAN ADMIN (ROADS) — LOK SEVA SERVICE TIMELINES
+================================================================================
+
+Service                                      Timeline          Clock starts
+--------------------------------------------------------------------------------
+Pothole on a ward road                       7 days            registration
+Road digging / cutting left unrestored       7 days            registration, or end of permitted cut, whichever is earlier
+Restoration after utility work               7 days            work completion
+Waterlogging from a blocked drain           3 days            registration
+Fallen divider, open trench, no barricade    make safe 24 hours, restore 7 days
+
+4.1 Road digging
+- No excavation without a cut permission. PHE and MPPKVVCL are informed before digging starts.
+- The agency that digs owns restoration. "Work in progress" is not a closure.
+- An open trench needs barricades and a filled surface within the timeline above. A ticket about road digging stays open until the surface is restored and the citizen confirms passage is safe.
+
+================================================================================
+5. REPEAT CLOSURE AND CROSS-DEPARTMENT RULES
+================================================================================
+
+5.1 Defective Satisfactory Closed (20-day repeat)
+- If a new complaint describes the same failure, in the same ward, within 20 days of a Satisfactory Closed ticket, the new ticket is a recurrence, not a fresh success.
+- The earlier Satisfactory Closed is marked defective. It is reopened or audit-flagged. It must not be counted in the department's resolved tally.
+- The new ticket keeps its own ticket_id and is escalated to Level 2 on day one.
+- Three or more recurrences in that 20-day window in one ward: Level 3 (Collector) and a field audit of the closures.
+- This rule covers the Sehore-type pattern: handpump/motor burnout after 6pm, closed Satisfactory, then the same complaint filed again inside 20 days.
+
+5.2 Road digging followed by water pipe burst
+- If Urban Admin road-digging complaints exist in a ward and PHE water-pipe-burst complaints appear in that same ward within 7 days, the tickets are linked as one incident.
+- Joint inspection (Urban Admin + PHE) within 24 hours of the first burst ticket.
+- Supply restoration follows the PHE 24-hour burst timeline. Road restoration stays on the Urban Admin clock.
+- Cost of the burst repair is recorded against the agency that dug, unless the joint inspection finds an unrelated cause.
+- A digging ticket cannot be Satisfactory Closed while a linked burst ticket is still open.
+- The 3-day pattern (digging, then bursts in the same ward) is automatically queued for this rule. It does not wait for the 7-day outer limit.
+
+5.3 Hotspot, independent of closure status
+- 8 or more open complaints of one type in one ward → ward hotspot on the 181 dashboard.
+- Hotspot review is weekly at the Collector 181 meeting for Bhopal, Vidisha, Sehore, and Raisen.
+
+================================================================================
+6. STATUS VALUES ALLOWED ON A TICKET
+================================================================================
+
+Open                  Registered, not yet attended.
+In Progress           Field work underway. closure_date empty.
+Satisfactory Closed   Citizen confirmed fix. closure_date required. Counts as resolved unless Rule 5.1 flags it defective.
+Unsatisfactory        Citizen rejected the fix. closure_date is the feedback date. Ticket is reopened.
+Closed                Withdrawn or duplicate only, with reason. Does not count as resolved.
+
+================================================================================
+7. WHAT THE 181 CELL REPORTS EACH WEEK
+================================================================================
+
+- Tickets that breached the service timeline, by department and district.
+- Satisfactory Closed tickets that received a repeat complaint within 20 days (Rule 5.1).
+- Wards where road digging was followed by a pipe burst or cable fault (Rule 5.2).
+- Evening-peak motor burnout clusters with no feeder voltage reading (Rule 3.1).
+- Any ward hotspot under Rule 5.3.

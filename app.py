@@ -1,0 +1,256 @@
+from __future__ import annotations
+
+import os
+from datetime import datetime
+from pathlib import Path
+
+import folium
+import pandas as pd
+import streamlit as st
+from streamlit_folium import st_folium
+
+import engine
+
+st.set_page_config(
+    page_title="Resolve.AI | CM Helpline 181 Intelligence",
+    page_icon="🛡️",
+    layout="wide",
+)
+
+st.markdown(
+    """
+    <style>
+    .kpi-card {
+        background: #0f172a;
+        border: 1px solid #1e293b;
+        border-radius: 12px;
+        padding: 16px 20px;
+        color: #f8fafc;
+    }
+    .kpi-label { font-size: 0.85rem; color: #94a3b8; margin-bottom: 4px; }
+    .kpi-val { font-size: 1.8rem; font-weight: 700; color: #38bdf8; }
+    .diag-card {
+        background: #111827;
+        border-left: 5px solid #ef4444;
+        border-radius: 10px;
+        padding: 18px;
+        margin-bottom: 16px;
+        color: #f1f5f9;
+    }
+    .diag-card.resolved { border-left-color: #22c55e; opacity: 0.88; }
+    .badge-red {
+        background: #7f1d1d; color: #fecaca; padding: 3px 10px;
+        border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+    }
+    .badge-green {
+        background: #14532d; color: #bbf7d0; padding: 3px 10px;
+        border-radius: 999px; font-size: 0.78rem; font-weight: 600;
+    }
+    .quote-box {
+        background: #1e293b; padding: 8px 12px; border-radius: 6px;
+        font-size: 0.86rem; margin: 5px 0; color: #cbd5e1;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+
+@st.cache_data(show_spinner="Running Resolve.AI Spatio-Temporal & NLP Engine...")
+def load_pipeline(file_mtime: float, api_key_hash: str) -> dict:
+    return engine.run()
+
+
+if "actions" not in st.session_state:
+    st.session_state["actions"] = {}  # cluster_id -> "accepted" | "false_alarm"
+
+# --- SIDEBAR ---
+with st.sidebar:
+    st.title("🛡️ Resolve.AI")
+    st.caption("Systemic Root-Cause Engine • CM Helpline 181")
+
+    api_key = st.text_input("Gemini API Key (Optional)", type="password", placeholder="AIzaSy...")
+    if api_key:
+        os.environ["GEMINI_API_KEY"] = api_key.strip()
+
+    district_filter = st.selectbox(
+        "Filter District",
+        ["All Districts", "Bhopal", "Sehore", "Vidisha", "Raisen"],
+    )
+
+    st.divider()
+    st.subheader("📲 Live 181 Ticket Simulator")
+    with st.form("sim_form", clear_on_submit=True):
+        sim_name = st.text_input("Citizen Name", value="Ramesh Verma")
+        sim_phone = st.text_input("Mobile Number", value="9876543210")
+        sim_district = st.selectbox("District", ["Sehore", "Bhopal", "Vidisha", "Raisen"])
+        sim_ward = st.text_input("Ward", value="Ward-4")
+        sim_dept = st.selectbox("Department", ["MPPKVVCL", "PHE", "Urban Admin"])
+        sim_text = st.text_area(
+            "Complaint Description (English)",
+            value="Voltage drops sharply after 6pm and the handpump motor burned out again, my mobile number is 9876543210.",
+        )
+        submitted = st.form_submit_button("Submit & Run Privacy Gate")
+
+    if submitted and sim_text.strip():
+        coords = {
+            "Sehore": (23.2112, 77.0915),
+            "Bhopal": (23.2310, 77.3980),
+            "Vidisha": (23.5251, 77.8081),
+            "Raisen": (23.3315, 77.7890),
+        }
+        lat, lon = coords[sim_district]
+        df_existing = pd.read_csv(engine.COMPLAINTS_PATH, encoding="utf-8-sig")
+        new_id = f"181-2026-{len(df_existing) + 1:05d}"
+        new_row = pd.DataFrame(
+            [
+                {
+                    "ticket_id": new_id,
+                    "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+                    "citizen_name": sim_name,
+                    "phone": sim_phone,
+                    "district": sim_district,
+                    "ward": sim_ward,
+                    "lat": lat,
+                    "lon": lon,
+                    "department": sim_dept,
+                    "complaint_text": sim_text,
+                    "status": "Open",
+                    "closure_date": "",
+                }
+            ]
+        )
+        updated = pd.concat([df_existing, new_row], ignore_index=True)
+        updated.to_csv(engine.COMPLAINTS_PATH, index=False, encoding="utf-8-sig")
+
+        scrubbed_preview = engine._scrub_free_text(sim_text, [sim_name])
+        st.success(f"Ticket {new_id} logged!")
+        st.info(f"**PII Scrubbed Output:**\n\n{scrubbed_preview}")
+        st.cache_data.clear()
+
+# --- RUN ENGINE ---
+mtime = Path(engine.COMPLAINTS_PATH).stat().st_mtime
+data = load_pipeline(mtime, str(bool(os.getenv("GEMINI_API_KEY"))))
+
+clusters = data["clusters"]
+briefs = data["briefs"]
+
+if district_filter != "All Districts":
+    filtered = [
+        (c, b) for c, b in zip(clusters, briefs) if c["district"] == district_filter
+    ]
+    clusters = [x[0] for x in filtered]
+    briefs = [x[1] for x in filtered]
+
+accepted_count = sum(1 for v in st.session_state["actions"].values() if v == "accepted")
+prevented_repeats = sum(
+    c["size"] for c in clusters if st.session_state["actions"].get(c["cluster_id"]) == "accepted"
+)
+rii_score = round(max(0.0, 100.0 - data["zombie_reemergence_pct"] + (accepted_count * 4.5)), 1)
+
+# --- HEADER & KPIs ---
+st.title("🛡️ Resolve.AI — Root-Cause Intelligence Dashboard")
+st.caption("Shifting CM Helpline 181 from Ticket Routing to Systemic Failure Epidemiology (K-Anonymity ≥ 5)")
+
+k1, k2, k3, k4 = st.columns(4)
+with k1:
+    st.markdown(
+        f'<div class="kpi-card"><div class="kpi-label">Total Grievances Analyzed</div>'
+        f'<div class="kpi-val">{data["complaints"]}</div></div>',
+        unsafe_allow_html=True,
+    )
+with k2:
+    st.markdown(
+        f'<div class="kpi-card"><div class="kpi-label">Active Systemic Clusters</div>'
+        f'<div class="kpi-val">{len(clusters)}</div></div>',
+        unsafe_allow_html=True,
+    )
+with k3:
+    st.markdown(
+        f'<div class="kpi-card"><div class="kpi-label">Resolution Integrity Index (RII)</div>'
+        f'<div class="kpi-val">{rii_score}%</div></div>',
+        unsafe_allow_html=True,
+    )
+with k4:
+    st.markdown(
+        f'<div class="kpi-card"><div class="kpi-label">Repeat Tickets Prevented</div>'
+        f'<div class="kpi-val">{prevented_repeats}</div></div>',
+        unsafe_allow_html=True,
+    )
+
+st.write("")
+
+# --- MAIN TWO-COLUMN LAYOUT ---
+left_col, right_col = st.columns([1.05, 1.25], gap="large")
+
+with left_col:
+    st.subheader("🗺️ Ward-Level Hotspot Map (Privacy-Preserved)")
+    center_lat = clusters[0]["lat"] if clusters else 23.2599
+    center_lon = clusters[0]["lon"] if clusters else 77.4126
+    m = folium.Map(location=[center_lat, center_lon], zoom_start=9, tiles="OpenStreetMap")
+
+    for c, b in zip(clusters, briefs):
+        is_done = st.session_state["actions"].get(c["cluster_id"]) == "accepted"
+        color = "#22c55e" if is_done else ("#ef4444" if c["zombie_rate_pct"] >= 40 else "#f59e0b")
+        folium.CircleMarker(
+            location=[c["lat"], c["lon"]],
+            radius=max(10, min(26, c["size"] // 2)),
+            color=color,
+            fill=True,
+            fill_color=color,
+            fill_opacity=0.65,
+            popup=folium.Popup(
+                f"<b>{b['title_en']}</b><br>Tickets: {c['size']}<br>Zombie Rate: {c['zombie_rate_pct']}%",
+                max_width=260,
+            ),
+            tooltip=f"{c['district']} {c['ward']} ({c['size']} tickets)",
+        ).add_to(m)
+
+    st_folium(m, width=None, height=480, returned_objects=[])
+    st.caption("ℹ️ Only clusters with ≥ 5 complaints are plotted (K-anonymity guardrail).")
+
+with right_col:
+    st.subheader("📋 Officer Diagnostic Briefs (SOP-Grounded)")
+    if not clusters:
+        st.info("No systemic clusters (≥ 5 tickets) found for this filter.")
+
+    for c, b in zip(clusters, briefs):
+        cid = c["cluster_id"]
+        action_state = st.session_state["actions"].get(cid)
+        card_cls = "diag-card resolved" if action_state == "accepted" else "diag-card"
+        badge_cls = "badge-green" if action_state == "accepted" else "badge-red"
+        badge_txt = (
+            "✅ PREVENTIVE ACTION LOGGED"
+            if action_state == "accepted"
+            else f"⚠️ {c['zombie_rate_pct']}% REOPENED IN 30 DAYS • {c['size']} TICKETS"
+        )
+
+        quotes_html = "".join(
+            f'<div class="quote-box">“{q}”</div>' for q in c["sample_complaints"][:3]
+        )
+        st.markdown(
+            f"""
+            <div class="{card_cls}">
+                <span class="{badge_cls}">{badge_txt}</span>
+                <h4 style="margin:10px 0 4px 0;">{b['title_en']}</h4>
+                <div style="color:#94a3b8; font-size:0.9rem; margin-bottom:10px;"><b>Affected Asset:</b> {b['affected_asset']} • <b>Location:</b> {c['district']} ({c['ward']})</div>
+                <p style="font-size:0.92rem;"><b>Root Cause:</b> {b['root_cause_analysis']}</p>
+                <p style="font-size:0.9rem; color:#38bdf8;"><b>Cross-Dept Link:</b> {b['cross_dept_link']}</p>
+                <div style="margin:8px 0;"><b>Anonymized Citizen Evidence:</b>{quotes_html}</div>
+                <p style="font-size:0.92rem; background:#0f172a; padding:10px; border-radius:8px; border:1px solid #334155;">
+                    <b>📌 Recommended SOP Action:</b> {b['recommended_sop_action']}
+                </p>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+
+        btn1, btn2 = st.columns(2)
+        with btn1:
+            if st.button("✅ Accept & Log Action", key=f"acc_{cid}", use_container_width=True):
+                st.session_state["actions"][cid] = "accepted"
+                st.rerun()
+        with btn2:
+            if st.button("🚫 Mark False Alarm", key=f"fa_{cid}", use_container_width=True):
+                st.session_state["actions"][cid] = "false_alarm"
+                st.rerun()

@@ -1,0 +1,251 @@
+﻿ticket_id,timestamp,citizen_name,phone,district,ward,lat,lon,department,complaint_text,status,closure_date
+181-2026-00001,2026-09-01 14:22:48,Prakash Malviya,6811437447,Vidisha,Ward-12,23.540692,77.802002,PHE,"Handpump ka handle toot gaya hai, log door se paani la rahe hain.",Unsatisfactory,2026-09-11
+181-2026-00002,2026-09-02 20:27:26,Firoz Sharma,9903067383,Raisen,Ward-10,23.341078,77.802815,PHE,"Pipeline se dheere dheere leak ho raha hai, gali geeli rehti hai.",Open,
+181-2026-00003,2026-09-03 21:11:40,Firoz Sahu,8604661839,Raisen,Ward-9,23.333471,77.78569,PHE,"Water pressure bahut kam hai, tank bhar hi nahi raha.",Satisfactory Closed,2026-09-13
+181-2026-00004,2026-09-04 22:54:40,Imran Dangi,9240049915,Vidisha,Ward-9,23.533693,77.820712,PHE,"Nalka khula chhoot gaya hai, paani bekaar beh raha hai.",Unsatisfactory,2026-09-07
+181-2026-00005,2026-09-04 23:37:52,Aarti Ahirwar,9798079359,Sehore,Ward-9,23.187671,77.083623,PHE,"Water pressure bahut kam hai, tank bhar hi nahi raha.",Unsatisfactory,2026-09-06
+181-2026-00006,2026-09-05 21:14:52,Bhavna Bano,7462873342,Vidisha,Ward-11,23.531535,77.810111,MPPKVVCL,"बिजली दो दिन से गुल है, फ्रिज का सामान खराब हो गया।",Satisfactory Closed,2026-09-11
+181-2026-00007,2026-09-06 10:05:54,Ghanshyam Rathore,9589178390,Vidisha,Ward-10,23.518756,77.796373,PHE,"Nalka khula chhoot gaya hai, paani bekaar beh raha hai.",Satisfactory Closed,2026-09-18
+181-2026-00008,2026-09-07 02:58:00,Lakshmi Joshi,6746488771,Vidisha,Ward-15,23.516663,77.795221,PHE,"Tanker maanga tha lekin aaj tak nahi aaya, ghar mein paani khatam hai.",Satisfactory Closed,2026-09-17
+181-2026-00009,2026-09-07 04:51:32,Ramesh Qureshi,9008484086,Vidisha,Ward-1,23.514974,77.806516,Urban Admin,मेन रोड पर स्पीड ब्रेकर टूट गया है।,Satisfactory Closed,2026-09-08
+181-2026-00010,2026-09-07 05:05:30,Farida Joshi,6390053293,Sehore,Ward-9,23.217461,77.090214,MPPKVVCL,"Naya connection ke liye apply kiya, teen hafte ho gaye koi update nahi.",Open,
+181-2026-00011,2026-09-07 20:57:59,Lata Rathore,8523149135,Raisen,Ward-11,23.333288,77.781463,MPPKVVCL,"Bill bahut zyada aaya hai, meter tezi se ghoom raha hai.",Open,
+181-2026-00012,2026-09-08 02:08:44,Ashok Bee,9675254599,Vidisha,Ward-14,23.512257,77.813764,PHE,"Hamare ward mein do din se paani nahi aa raha, subah ki supply band hai.",Open,
+181-2026-00013,2026-09-09 20:24:21,Meena Prajapati,7806578759,Raisen,Ward-7,23.34528,77.788245,MPPKVVCL,"बिजली दो दिन से गुल है, फ्रिज का सामान खराब हो गया।",Open,
+181-2026-00014,2026-09-10 02:18:53,Ashok Rathore,6593252500,Raisen,Ward-9,23.324626,77.788656,PHE,"Pipeline se dheere dheere leak ho raha hai, gali geeli rehti hai.",Satisfactory Closed,2026-09-11
+181-2026-00015,2026-09-10 17:35:15,Bhavna Sen,7595327877,Raisen,Ward-2,23.323129,77.779925,PHE,"Tanker maanga tha lekin aaj tak nahi aaya, ghar mein paani khatam hai.",Closed,2026-09-20
+181-2026-00016,2026-09-11 00:20:42,Kavita Bano,7174596158,Sehore,Ward-14,23.188613,77.097421,Urban Admin,मेन रोड पर स्पीड ब्रेकर टूट गया है।,Open,
+181-2026-00017,2026-09-11 09:10:36,Imran Sen,9788925546,Raisen,Ward-9,23.318931,77.773227,MPPKVVCL,"Bill bahut zyada aaya hai, meter tezi se ghoom raha hai.",Satisfactory Closed,2026-09-14
+181-2026-00018,2026-09-12 02:27:49,Yusuf Thakur,6545226752,Vidisha,Ward-10,23.532469,77.795199,Urban Admin,"सड़क पर गहरा गड्ढा हो गया है, बच्चे गिर रहे हैं।",Closed,2026-09-18
+181-2026-00019,2026-09-12 09:40:06,Meena Dwivedi,8835642087,Bhopal,Ward-9,23.267776,77.398838,PHE,"मोहल्ले में तीन दिन से पानी नहीं आ रहा, सुबह की सप्लाई बंद है।",Open,
+181-2026-00020,2026-09-13 07:58:57,Shabnam Thakur,9513709859,Bhopal,Ward-13,23.256105,77.404121,MPPKVVCL,"Transformer phat gaya hai, poori line band hai.",Satisfactory Closed,2026-09-24
+181-2026-00021,2026-09-13 07:59:50,Kavita Bee,6461849926,Bhopal,Ward-12,23.246068,77.410595,Urban Admin,"Gali ki sadak dhas gayi hai, ambulance nahi ghus pa rahi.",In Progress,
+181-2026-00022,2026-09-13 23:04:37,Salim Joshi,7025909479,Raisen,Ward-1,23.328926,77.791038,PHE,"पानी गंदा आ रहा है, बर्तन में मिट्टी जम रही है।",Unsatisfactory,2026-09-14
+181-2026-00023,2026-09-14 07:14:16,Firoz Chouhan,9878339187,Sehore,Ward-6,23.207127,77.074889,MPPKVVCL,"Pole ki tar spark kar rahi hai, bachche us raaste se jaate hain.",In Progress,
+181-2026-00024,2026-09-14 11:34:19,Rekha Joshi,9618251286,Raisen,Ward-1,23.323835,77.777479,Urban Admin,"नाली जाम है, सड़क पर गंदा पानी भरा रहता है।",In Progress,
+181-2026-00025,2026-09-14 22:07:37,Radha Prajapati,6801006231,Raisen,Ward-3,23.33988,77.783678,Urban Admin,मेन रोड पर स्पीड ब्रेकर टूट गया है।,Open,
+181-2026-00026,2026-09-16 03:40:28,Aarti Khan,9152809885,Sehore,Ward-7,23.196251,77.076176,Urban Admin,मेन रोड पर स्पीड ब्रेकर टूट गया है।,Open,
+181-2026-00027,2026-09-16 05:32:12,Kiran Dwivedi,6928565431,Sehore,Ward-7,23.219181,77.068166,Urban Admin,मेन रोड पर स्पीड ब्रेकर टूट गया है।,Closed,2026-09-22
+181-2026-00028,2026-09-16 07:29:28,Suresh Khan,6475412126,Sehore,Ward-3,23.19868,77.09522,Urban Admin,"नाली जाम है, सड़क पर गंदा पानी भरा रहता है।",In Progress,
+181-2026-00029,2026-09-17 13:31:19,Dinesh Khan,9329451168,Vidisha,Ward-2,23.541273,77.806265,PHE,"Pipeline se dheere dheere leak ho raha hai, gali geeli rehti hai.",Open,
+181-2026-00030,2026-09-17 20:22:25,Aarti Singh,9062962015,Sehore,Ward-5,23.21926,77.069671,MPPKVVCL,"Pole ki tar spark kar rahi hai, bachche us raaste se jaate hain.",Satisfactory Closed,2026-09-26
+181-2026-00031,2026-09-19 10:46:11,Javed Rahim,7490211586,Raisen,Ward-3,23.326857,77.784732,MPPKVVCL,"Kal raat se bijli nahi hai, transformer se aawaz aa rahi thi.",Open,
+181-2026-00032,2026-09-19 23:24:16,Lakshmi Sahu,6888059296,Vidisha,Ward-4,23.519402,77.817682,PHE,"Paani peela aa raha hai, bachchon ko pet ki problem ho rahi hai.",Open,
+181-2026-00033,2026-09-20 19:35:51,Javed Chouhan,9383206038,Sehore,Ward-2,23.204911,77.067287,MPPKVVCL,"Naya connection ke liye apply kiya, teen hafte ho gaye koi update nahi.",Satisfactory Closed,2026-09-24
+181-2026-00034,2026-09-21 01:13:39,Harish Dwivedi,7347212281,Sehore,Ward-9,23.186937,77.093772,Urban Admin,मेन रोड पर स्पीड ब्रेकर टूट गया है।,Unsatisfactory,2026-10-02
+181-2026-00035,2026-09-22 07:12:11,Ramesh Rahim,7284210205,Bhopal,Ward-14,23.269446,77.402058,PHE,"Water pressure bahut kam hai, tank bhar hi nahi raha.",Satisfactory Closed,2026-10-02
+181-2026-00036,2026-09-22 16:32:55,Nazma Yadav,9886153355,Sehore,Ward-2,23.213225,77.078443,PHE,"हैंडपंप खराब है, महिलाओं को आधा किलोमीटर दूर जाना पड़ रहा है।",Open,
+181-2026-00037,2026-09-24 12:37:57,Kiran Yadav,7992750373,Bhopal,Ward-7,23.254999,77.394981,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Satisfactory Closed,2026-09-27
+181-2026-00038,2026-09-24 17:29:53,Anil Sahu,9156793341,Vidisha,Ward-2,23.54015,77.808978,PHE,"पानी गंदा आ रहा है, बर्तन में मिट्टी जम रही है।",Satisfactory Closed,2026-09-30
+181-2026-00039,2026-09-25 01:01:16,Abdul Yadav,6969379237,Bhopal,Ward-5,23.254805,77.410105,Urban Admin,"नाली जाम है, सड़क पर गंदा पानी भरा रहता है।",Satisfactory Closed,2026-09-28
+181-2026-00040,2026-09-25 13:21:16,Harish Solanki,7457861035,Vidisha,Ward-15,23.537085,77.820231,PHE,"मोहल्ले में तीन दिन से पानी नहीं आ रहा, सुबह की सप्लाई बंद है।",Open,
+181-2026-00041,2026-09-25 15:23:58,Sanjay Thakur,6490278742,Bhopal,Ward-15,23.257453,77.406204,PHE,"Handpump ka handle toot gaya hai, log door se paani la rahe hain.",Open,
+181-2026-00042,2026-09-26 14:13:57,Imran Ali,7171210032,Sehore,Ward-7,23.203485,77.091379,PHE,"Hamare ward mein do din se paani nahi aa raha, subah ki supply band hai.",Closed,2026-10-04
+181-2026-00043,2026-09-26 20:24:13,Farida Dwivedi,7395962923,Vidisha,Ward-5,23.538593,77.79126,MPPKVVCL,"Bill bahut zyada aaya hai, meter tezi se ghoom raha hai.",In Progress,
+181-2026-00044,2026-09-28 14:58:32,Lakshmi Rajput,8812604223,Vidisha,Ward-13,23.509237,77.802729,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",In Progress,
+181-2026-00045,2026-09-29 16:43:39,Suresh Kushwaha,8777520471,Vidisha,Ward-5,23.508739,77.792063,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Satisfactory Closed,2026-10-07
+181-2026-00046,2026-09-29 23:43:38,Kiran Verma,7863840666,Sehore,Ward-3,23.215218,77.091861,PHE,"हैंडपंप खराब है, महिलाओं को आधा किलोमीटर दूर जाना पड़ रहा है।",Open,
+181-2026-00047,2026-09-30 01:25:57,Yusuf Rahim,6909743953,Bhopal,Ward-4,23.255629,77.407523,Urban Admin,"Gali ki sadak dhas gayi hai, ambulance nahi ghus pa rahi.",Open,
+181-2026-00048,2026-09-30 13:41:12,Abdul Bano,8647154379,Vidisha,Ward-11,23.520806,77.795098,MPPKVVCL,"मीटर तेज चल रहा है, बिल अचानक दोगुना आ गया।",Open,
+181-2026-00049,2026-10-01 01:17:59,Lakshmi Joshi,8625753260,Sehore,Ward-3,23.188697,77.08512,PHE,"Handpump ka handle toot gaya hai, log door se paani la rahe hain.",Unsatisfactory,2026-10-06
+181-2026-00050,2026-10-01 09:40:00,Sunita Ali,8332181960,Sehore,Ward-4,23.2112,77.0915,MPPKVVCL,Sehore Ward-4 mein shaam 6pm ke baad handpump ka motor burnout ho gaya. Ticket note 1.,Satisfactory Closed,2026-10-06
+181-2026-00051,2026-10-01 14:01:00,Vikram Sen,6838637940,Sehore,Ward-4,23.21165,77.0919,MPPKVVCL,Sehore Ward-4 mein shaam 6pm ke baad handpump ka motor burnout ho gaya. Ticket note 2.,Satisfactory Closed,2026-10-06
+181-2026-00052,2026-10-01 19:10:00,Salim Rahim,7351161559,Sehore,Ward-4,23.2121,77.0923,MPPKVVCL,"Raat 6pm ke baad light kamzor padti hai, handpump ka motor burnout ho gaya. Bachchon ke liye paani nahi.",Satisfactory Closed,2026-10-06
+181-2026-00053,2026-10-02 00:16:00,Javed Qureshi,6618495931,Sehore,Ward-4,23.21255,77.0915,MPPKVVCL,Sehore Ward-4 mein shaam 6pm ke baad handpump ka motor burnout ho gaya. Ticket note 4.,Satisfactory Closed,2026-10-06
+181-2026-00054,2026-10-02 05:02:00,Lakshmi Khan,7164752553,Sehore,Ward-4,23.213,77.0919,MPPKVVCL,"Kal 6pm ke baad voltage gira aur handpump motor burnout ho gaya, Sehore Ward-4. Paani band hai.",Satisfactory Closed,2026-10-06
+181-2026-00055,2026-10-02 10:17:00,Firoz Prajapati,7832764835,Sehore,Ward-4,23.21345,77.0923,MPPKVVCL,Sehore Ward-4 mein shaam 6pm ke baad handpump ka motor burnout ho gaya. Ticket note 6.,Satisfactory Closed,2026-10-06
+181-2026-00056,2026-10-02 11:07:51,Nazma Sen,9631779717,Raisen,Ward-14,23.319455,77.798051,PHE,"Water pressure bahut kam hai, tank bhar hi nahi raha.",Closed,2026-10-03
+181-2026-00057,2026-10-02 13:57:01,Firoz Solanki,7465472269,Bhopal,Ward-7,23.265571,77.416422,Urban Admin,"नाली जाम है, सड़क पर गंदा पानी भरा रहता है।",In Progress,
+181-2026-00058,2026-10-02 15:03:00,Imran Sahu,8641395376,Sehore,Ward-4,23.2112,77.0915,MPPKVVCL,"Kal 6pm ke baad voltage gira aur handpump motor burnout ho gaya, Sehore Ward-4. Paani band hai.",Satisfactory Closed,2026-10-06
+181-2026-00059,2026-10-02 20:29:00,Shabnam Malviya,7884969653,Sehore,Ward-4,23.21165,77.0919,MPPKVVCL,"Kal 6pm ke baad voltage gira aur handpump motor burnout ho gaya, Sehore Ward-4. Paani band hai.",Satisfactory Closed,2026-10-06
+181-2026-00060,2026-10-03 01:08:00,Prakash Khan,6122691669,Sehore,Ward-4,23.2121,77.0923,MPPKVVCL,"Public handpump ka motor burnout ho gaya, hamesha 6pm ke baad. Sehore Ward-4, mohalla bina paani.",Satisfactory Closed,2026-10-06
+181-2026-00061,2026-10-03 06:29:00,Shabnam Qureshi,6184514627,Sehore,Ward-4,23.21255,77.0915,MPPKVVCL,"Public handpump ka motor burnout ho gaya, hamesha 6pm ke baad. Sehore Ward-4, mohalla bina paani.",Satisfactory Closed,2026-10-06
+181-2026-00062,2026-10-03 09:38:23,Mohan Kushwaha,7677345401,Vidisha,Ward-11,23.515482,77.793707,Urban Admin,मेन रोड पर स्पीड ब्रेकर टूट गया है।,Open,
+181-2026-00063,2026-10-03 11:00:00,Nazma Dwivedi,7814893252,Sehore,Ward-4,23.213,77.0919,MPPKVVCL,Handpump motor burnout 6pm ke baad ho raha hai Ward-4 Sehore. Mechanic bola low voltage hai.,Satisfactory Closed,2026-10-06
+181-2026-00064,2026-10-03 16:34:00,Ramesh Ahirwar,8701543039,Sehore,Ward-4,23.21345,77.0923,MPPKVVCL,"Public handpump ka motor burnout ho gaya, hamesha 6pm ke baad. Sehore Ward-4, mohalla bina paani.",Satisfactory Closed,2026-10-06
+181-2026-00065,2026-10-03 20:38:49,Naveen Verma,7836702410,Sehore,Ward-11,23.215225,77.098579,PHE,"Nalka khula chhoot gaya hai, paani bekaar beh raha hai.",Unsatisfactory,2026-10-15
+181-2026-00066,2026-10-03 21:05:00,Prakash Khan,7278248963,Sehore,Ward-4,23.2112,77.0915,MPPKVVCL,Sehore Ward-4 mein shaam 6pm ke baad handpump ka motor burnout ho gaya. Ticket note 13.,Satisfactory Closed,2026-10-06
+181-2026-00067,2026-10-04 02:34:00,Naveen Dangi,8787133150,Sehore,Ward-4,23.21165,77.0919,MPPKVVCL,"Kal 6pm ke baad voltage gira aur handpump motor burnout ho gaya, Sehore Ward-4. Paani band hai.",Satisfactory Closed,2026-10-06
+181-2026-00068,2026-10-04 07:37:00,Pooja Thakur,7010310518,Sehore,Ward-4,23.2121,77.0923,MPPKVVCL,"Public handpump ka motor burnout ho gaya, hamesha 6pm ke baad. Sehore Ward-4, mohalla bina paani.",Satisfactory Closed,2026-10-06
+181-2026-00069,2026-10-04 12:15:00,Prakash Bee,7997376311,Sehore,Ward-4,23.21255,77.0915,MPPKVVCL,Handpump motor burnout 6pm ke baad ho raha hai Ward-4 Sehore. Mechanic bola low voltage hai.,Satisfactory Closed,2026-10-06
+181-2026-00070,2026-10-04 14:36:06,Javed Rahim,9762120216,Sehore,Ward-15,23.21139,77.080414,PHE,"Handpump ka handle toot gaya hai, log door se paani la rahe hain.",In Progress,
+181-2026-00071,2026-10-04 17:13:56,Kavita Yadav,7394312908,Sehore,Ward-4,23.211939,77.099528,PHE,"Nalka khula chhoot gaya hai, paani bekaar beh raha hai.",Unsatisfactory,2026-10-13
+181-2026-00072,2026-10-04 17:27:00,Dinesh Bano,9010651333,Sehore,Ward-4,23.213,77.0919,MPPKVVCL,Handpump motor burnout 6pm ke baad ho raha hai Ward-4 Sehore. Mechanic bola low voltage hai.,Satisfactory Closed,2026-10-06
+181-2026-00073,2026-10-04 22:34:00,Mohan Bano,7473178108,Sehore,Ward-4,23.21345,77.0923,MPPKVVCL,"Raat 6pm ke baad light kamzor padti hai, handpump ka motor burnout ho gaya. Bachchon ke liye paani nahi.",Satisfactory Closed,2026-10-06
+181-2026-00074,2026-10-05 00:07:34,Salim Joshi,6433154100,Raisen,Ward-3,23.325422,77.773801,MPPKVVCL,"Pole ki tar spark kar rahi hai, bachche us raaste se jaate hain.",Satisfactory Closed,2026-10-07
+181-2026-00075,2026-10-06 20:30:35,Seema Sahu,8517123685,Vidisha,Ward-3,23.535414,77.821653,Urban Admin,"Gali ki sadak dhas gayi hai, ambulance nahi ghus pa rahi.",Unsatisfactory,2026-10-11
+181-2026-00076,2026-10-07 08:30:00,Rakesh Yadav,9773602606,Sehore,Ward-4,23.212,77.0912,MPPKVVCL,"Phir se 6pm ke baad handpump motor burnout ho gaya Sehore Ward-4. Pichhli baar Satisfactory Closed kiya tha, paani phir band hai. Ref 1.",Open,
+181-2026-00077,2026-10-07 10:27:31,Naveen Ali,7611037129,Sehore,Ward-2,23.208565,77.076014,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Open,
+181-2026-00078,2026-10-08 01:41:55,Ramesh Solanki,9902959391,Sehore,Ward-4,23.208959,77.09632,MPPKVVCL,"Naya connection ke liye apply kiya, teen hafte ho gaye koi update nahi.",Open,
+181-2026-00079,2026-10-08 09:46:00,Lakshmi Bano,9234309805,Sehore,Ward-4,23.21242,77.09158,MPPKVVCL,"Handpump motor burnout 6pm ke baad. Voltage giri aur motor jal gaya. Sehore Ward-4, kripya feeder check karein. Ref 2.",Open,
+181-2026-00080,2026-10-08 11:49:27,Vikram Yadav,8472099934,Raisen,Ward-14,23.33958,77.788861,Urban Admin,"नाली जाम है, सड़क पर गंदा पानी भरा रहता है।",Open,
+181-2026-00081,2026-10-08 14:51:33,Mohan Sen,8138999404,Bhopal,Ward-3,23.268988,77.415825,MPPKVVCL,"बिजली दो दिन से गुल है, फ्रिज का सामान खराब हो गया।",In Progress,
+181-2026-00082,2026-10-09 08:50:45,Prakash Dangi,6379180552,Vidisha,Ward-9,23.528949,77.796891,MPPKVVCL,"Kal raat se bijli nahi hai, transformer se aawaz aa rahi thi.",Satisfactory Closed,2026-10-13
+181-2026-00083,2026-10-09 10:33:00,Lata Rathore,7081219136,Sehore,Ward-4,23.21284,77.09196,MPPKVVCL,"Phir se 6pm ke baad handpump motor burnout ho gaya Sehore Ward-4. Pichhli baar Satisfactory Closed kiya tha, paani phir band hai. Ref 3.",Open,
+181-2026-00084,2026-10-09 17:01:49,Naveen Bee,7445107622,Raisen,Ward-9,23.337517,77.772635,Urban Admin,"Sadak par bada gaddha hai, bike wale gir rahe hain.",Open,
+181-2026-00085,2026-10-09 18:01:44,Kiran Singh,9924593752,Vidisha,Ward-8,23.510951,77.801068,MPPKVVCL,"बिजली दो दिन से गुल है, फ्रिज का सामान खराब हो गया।",Unsatisfactory,2026-10-15
+181-2026-00086,2026-10-10 11:37:00,Rakesh Thakur,6916998543,Sehore,Ward-4,23.21326,77.09234,MPPKVVCL,Ward-4 Sehore: 6pm ke baad handpump motor burnout. Ghar aur school dono bina paani. Yeh naya ticket hai. Ref 4.,Open,
+181-2026-00087,2026-10-10 11:39:00,Sanjay Qureshi,7584168784,Vidisha,Ward-15,23.516621,77.803268,MPPKVVCL,"Kal raat se bijli nahi hai, transformer se aawaz aa rahi thi.",In Progress,
+181-2026-00088,2026-10-10 16:51:39,Yusuf Meena,6227530463,Vidisha,Ward-3,23.529094,77.813094,MPPKVVCL,"खंभे से तार लटक रही है, बारिश में खतरा है।",In Progress,
+181-2026-00089,2026-10-11 08:50:00,Shabnam Dangi,7475107991,Sehore,Ward-4,23.21368,77.0912,MPPKVVCL,Naya case: 6pm ke baad handpump ka motor burnout. Sehore Ward-4. Purani complaint band karke chale gaye the. Ref 5.,Open,
+181-2026-00090,2026-10-11 18:32:01,Shabnam Bee,8175183046,Raisen,Ward-15,23.315574,77.785856,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",In Progress,
+181-2026-00091,2026-10-11 18:36:33,Sunita Ahirwar,9499309728,Bhopal,Ward-6,23.253825,77.398546,Urban Admin,"Gali ki sadak dhas gayi hai, ambulance nahi ghus pa rahi.",Satisfactory Closed,2026-10-23
+181-2026-00092,2026-10-11 20:47:38,Ramesh Patel,6062003424,Raisen,Ward-10,23.334043,77.795018,Urban Admin,"Gali ki sadak dhas gayi hai, ambulance nahi ghus pa rahi.",Unsatisfactory,2026-10-18
+181-2026-00093,2026-10-12 09:34:00,Vikram Patel,8251354278,Sehore,Ward-4,23.212,77.09158,MPPKVVCL,Ward-4 Sehore: 6pm ke baad handpump motor burnout. Ghar aur school dono bina paani. Yeh naya ticket hai. Ref 6.,Open,
+181-2026-00094,2026-10-12 09:45:06,Deepak Qureshi,7742257905,Raisen,Ward-7,23.334971,77.791693,PHE,"मोहल्ले में तीन दिन से पानी नहीं आ रहा, सुबह की सप्लाई बंद है।",Satisfactory Closed,2026-10-24
+181-2026-00095,2026-10-12 10:15:18,Farida Sharma,7697117980,Vidisha,Ward-9,23.540948,77.81202,PHE,"Tanker maanga tha lekin aaj tak nahi aaya, ghar mein paani khatam hai.",Open,
+181-2026-00096,2026-10-12 23:42:06,Radha Bee,8058300335,Vidisha,Ward-10,23.522714,77.805559,MPPKVVCL,"बिजली दो दिन से गुल है, फ्रिज का सामान खराब हो गया।",Open,
+181-2026-00097,2026-10-13 10:49:00,Ashok Kushwaha,8124118244,Sehore,Ward-4,23.21242,77.09196,MPPKVVCL,Ward-4 Sehore: 6pm ke baad handpump motor burnout. Ghar aur school dono bina paani. Yeh naya ticket hai. Ref 7.,Open,
+181-2026-00098,2026-10-13 13:29:05,Yusuf Chouhan,7029702135,Bhopal,Ward-12,23.273221,77.407292,MPPKVVCL,"Kal raat se bijli nahi hai, transformer se aawaz aa rahi thi.",Open,
+181-2026-00099,2026-10-14 02:39:58,Ashok Bano,7392407581,Vidisha,Ward-6,23.531519,77.810635,MPPKVVCL,"Naya connection ke liye apply kiya, teen hafte ho gaye koi update nahi.",Satisfactory Closed,2026-10-23
+181-2026-00100,2026-10-14 06:48:39,Meena Qureshi,8842199330,Bhopal,Ward-5,23.276291,77.397445,Urban Admin,"Gali ki sadak dhas gayi hai, ambulance nahi ghus pa rahi.",Satisfactory Closed,2026-10-18
+181-2026-00101,2026-10-14 12:08:00,Salim Bee,8874016400,Sehore,Ward-4,23.21284,77.09234,MPPKVVCL,Naya case: 6pm ke baad handpump ka motor burnout. Sehore Ward-4. Purani complaint band karke chale gaye the. Ref 8.,Open,
+181-2026-00102,2026-10-14 22:59:22,Pooja Joshi,8060685361,Bhopal,Ward-5,23.24492,77.400371,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Unsatisfactory,2026-10-16
+181-2026-00103,2026-10-15 08:25:58,Deepak Verma,6202758842,Bhopal,Ward-4,23.245004,77.410241,Urban Admin,"Sadak par bada gaddha hai, bike wale gir rahe hain.",In Progress,
+181-2026-00104,2026-10-15 08:51:00,Shabnam Yadav,9868011280,Sehore,Ward-4,23.21326,77.0912,MPPKVVCL,Naya case: 6pm ke baad handpump ka motor burnout. Sehore Ward-4. Purani complaint band karke chale gaye the. Ref 9.,Open,
+181-2026-00105,2026-10-15 09:14:00,Farida Prajapati,7673657661,Sehore,Ward-7,23.220807,77.0861,Urban Admin,"नाली जाम है, सड़क पर गंदा पानी भरा रहता है।",Open,
+181-2026-00106,2026-10-15 10:58:06,Seema Solanki,8711305548,Sehore,Ward-14,23.186954,77.075025,MPPKVVCL,"खंभे से तार लटक रही है, बारिश में खतरा है।",Satisfactory Closed,2026-10-25
+181-2026-00107,2026-10-15 18:53:32,Naveen Ahirwar,6251341252,Raisen,Ward-10,23.317612,77.783671,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Unsatisfactory,2026-10-27
+181-2026-00108,2026-10-15 19:35:00,Farida Bano,7299911914,Raisen,Ward-9,23.325241,77.780943,PHE,"पानी गंदा आ रहा है, बर्तन में मिट्टी जम रही है।",Satisfactory Closed,2026-10-22
+181-2026-00109,2026-10-16 09:53:00,Imran Malviya,9204505331,Sehore,Ward-4,23.21368,77.09158,MPPKVVCL,Ward-4 Sehore: 6pm ke baad handpump motor burnout. Ghar aur school dono bina paani. Yeh naya ticket hai. Ref 10.,Open,
+181-2026-00110,2026-10-16 22:58:31,Lakshmi Solanki,9134936183,Vidisha,Ward-1,23.521807,77.814917,MPPKVVCL,"Kal raat se bijli nahi hai, transformer se aawaz aa rahi thi.",Open,
+181-2026-00111,2026-10-16 23:12:12,Suresh Yadav,8674680715,Raisen,Ward-11,23.342813,77.805886,MPPKVVCL,"बिजली दो दिन से गुल है, फ्रिज का सामान खराब हो गया।",In Progress,
+181-2026-00112,2026-10-17 09:51:24,Shabnam Ali,6406029333,Raisen,Ward-10,23.32956,77.805579,Urban Admin,"सड़क पर गहरा गड्ढा हो गया है, बच्चे गिर रहे हैं।",In Progress,
+181-2026-00113,2026-10-17 10:52:00,Bhavna Ahirwar,7322602563,Sehore,Ward-4,23.212,77.09196,MPPKVVCL,Ward-4 Sehore: 6pm ke baad handpump motor burnout. Ghar aur school dono bina paani. Yeh naya ticket hai. Ref 11.,Open,
+181-2026-00114,2026-10-17 13:10:20,Prakash Bano,8918033974,Bhopal,Ward-2,23.25649,77.408178,PHE,"Hamare ward mein do din se paani nahi aa raha, subah ki supply band hai.",Satisfactory Closed,2026-10-19
+181-2026-00115,2026-10-17 20:06:31,Kiran Khan,6592124998,Sehore,Ward-8,23.20816,77.068121,MPPKVVCL,"बिजली दो दिन से गुल है, फ्रिज का सामान खराब हो गया।",Satisfactory Closed,2026-10-25
+181-2026-00116,2026-10-17 23:14:46,Abdul Prajapati,8171467741,Bhopal,Ward-5,23.27156,77.417103,PHE,"Handpump ka handle toot gaya hai, log door se paani la rahe hain.",Open,
+181-2026-00117,2026-10-18 08:23:12,Kavita Singh,8562588153,Bhopal,Ward-12,23.244057,77.410426,MPPKVVCL,Din mein supply aati hai lekin raat ko 10 baje kat jaati hai.,In Progress,
+181-2026-00118,2026-10-18 09:27:37,Rakesh Solanki,7480861317,Vidisha,Ward-15,23.517469,77.82181,PHE,"Hamare ward mein do din se paani nahi aa raha, subah ki supply band hai.",Closed,2026-10-28
+181-2026-00119,2026-10-18 11:29:40,Anil Dangi,7996065307,Sehore,Ward-15,23.199792,77.08079,Urban Admin,मेन रोड पर स्पीड ब्रेकर टूट गया है।,Open,
+181-2026-00120,2026-10-18 11:47:00,Suresh Dangi,6733754330,Sehore,Ward-4,23.21242,77.09234,MPPKVVCL,Naya case: 6pm ke baad handpump ka motor burnout. Sehore Ward-4. Purani complaint band karke chale gaye the. Ref 12.,Open,
+181-2026-00121,2026-10-18 14:43:32,Firoz Khan,8283411080,Raisen,Ward-8,23.329533,77.798892,Urban Admin,"Barish ka paani nali mein nahi ja raha, gali mein bhar gaya hai.",Open,
+181-2026-00122,2026-10-18 17:00:00,Lakshmi Sen,6611724005,Raisen,Ward-6,23.336065,77.802948,Urban Admin,"Sadak par bada gaddha hai, bike wale gir rahe hain.",Satisfactory Closed,2026-10-22
+181-2026-00123,2026-10-19 00:07:47,Anil Sahu,9519398280,Raisen,Ward-6,23.323992,77.796018,Urban Admin,"Sadak par mitti aur gittar bikhra pada hai, dhool se saans phoolti hai.",In Progress,
+181-2026-00124,2026-10-19 03:25:36,Kamla Bee,7163735160,Sehore,Ward-12,23.188828,77.099288,PHE,"Nalka khula chhoot gaya hai, paani bekaar beh raha hai.",Open,
+181-2026-00125,2026-10-19 06:53:57,Meena Sahu,6527420549,Sehore,Ward-8,23.220608,77.086559,PHE,"हैंडपंप खराब है, महिलाओं को आधा किलोमीटर दूर जाना पड़ रहा है।",In Progress,
+181-2026-00126,2026-10-19 08:42:00,Salim Rahim,6458685014,Sehore,Ward-4,23.21284,77.0912,MPPKVVCL,"Handpump motor burnout 6pm ke baad. Voltage giri aur motor jal gaya. Sehore Ward-4, kripya feeder check karein. Ref 13.",Open,
+181-2026-00127,2026-10-20 03:41:42,Firoz Khan,8766072832,Bhopal,Ward-12,23.272437,77.407477,PHE,"Tanker maanga tha lekin aaj tak nahi aaya, ghar mein paani khatam hai.",Satisfactory Closed,2026-10-25
+181-2026-00128,2026-10-20 09:41:00,Shabnam Sharma,6965569816,Sehore,Ward-4,23.21326,77.09158,MPPKVVCL,Ward-4 Sehore: 6pm ke baad handpump motor burnout. Ghar aur school dono bina paani. Yeh naya ticket hai. Ref 14.,Open,
+181-2026-00129,2026-10-20 09:46:15,Anita Sharma,6479748016,Sehore,Ward-8,23.185834,77.101028,MPPKVVCL,Din mein supply aati hai lekin raat ko 10 baje kat jaati hai.,Open,
+181-2026-00130,2026-10-20 21:57:42,Yusuf Joshi,7507146112,Raisen,Ward-2,23.31388,77.780315,Urban Admin,"Sadak par mitti aur gittar bikhra pada hai, dhool se saans phoolti hai.",In Progress,
+181-2026-00131,2026-10-21 12:23:21,Prakash Sharma,8358112880,Raisen,Ward-5,23.332949,77.781182,MPPKVVCL,"खंभे से तार लटक रही है, बारिश में खतरा है।",Unsatisfactory,2026-10-29
+181-2026-00132,2026-10-21 22:17:08,Kiran Ali,9514010512,Sehore,Ward-5,23.19735,77.095234,MPPKVVCL,"Transformer phat gaya hai, poori line band hai.",In Progress,
+181-2026-00133,2026-10-22 01:42:17,Sanjay Sen,9416089899,Vidisha,Ward-9,23.509295,77.804036,MPPKVVCL,"खंभे से तार लटक रही है, बारिश में खतरा है।",Satisfactory Closed,2026-10-30
+181-2026-00134,2026-10-22 08:27:01,Radha Singh,8497334843,Vidisha,Ward-9,23.518802,77.81394,MPPKVVCL,"Transformer phat gaya hai, poori line band hai.",Closed,2026-10-30
+181-2026-00135,2026-10-22 20:09:07,Ramesh Verma,8739930561,Sehore,Ward-5,23.192864,77.094096,MPPKVVCL,"खंभे से तार लटक रही है, बारिश में खतरा है।",Unsatisfactory,2026-11-02
+181-2026-00136,2026-10-23 10:17:11,Naveen Khan,7285691463,Raisen,Ward-7,23.338765,77.773967,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Open,
+181-2026-00137,2026-10-23 18:44:23,Suresh Rathore,9405377351,Sehore,Ward-11,23.219178,77.092073,MPPKVVCL,"Pole ki tar spark kar rahi hai, bachche us raaste se jaate hain.",Unsatisfactory,2026-11-03
+181-2026-00138,2026-10-23 23:21:03,Deepak Sahu,8831323705,Sehore,Ward-11,23.197507,77.069338,MPPKVVCL,"Naya connection ke liye apply kiya, teen hafte ho gaye koi update nahi.",Unsatisfactory,2026-11-04
+181-2026-00139,2026-10-24 09:06:08,Sunita Thakur,6043006848,Raisen,Ward-14,23.343703,77.786151,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Satisfactory Closed,2026-10-26
+181-2026-00140,2026-10-24 19:33:12,Radha Khan,7992299590,Sehore,Ward-14,23.187839,77.074067,MPPKVVCL,"Pole ki tar spark kar rahi hai, bachche us raaste se jaate hain.",Satisfactory Closed,2026-11-03
+181-2026-00141,2026-10-24 21:18:25,Seema Prajapati,7563942788,Raisen,Ward-13,23.334741,77.803627,MPPKVVCL,"खंभे से तार लटक रही है, बारिश में खतरा है।",Unsatisfactory,2026-11-02
+181-2026-00142,2026-10-25 14:05:30,Shabnam Kushwaha,7910651801,Vidisha,Ward-9,23.522055,77.810401,MPPKVVCL,"Naya connection ke liye apply kiya, teen hafte ho gaye koi update nahi.",Satisfactory Closed,2026-11-01
+181-2026-00143,2026-10-25 16:32:33,Yusuf Prajapati,7266093796,Vidisha,Ward-9,23.51338,77.795865,MPPKVVCL,"मीटर तेज चल रहा है, बिल अचानक दोगुना आ गया।",Open,
+181-2026-00144,2026-10-25 20:34:51,Prakash Bano,9721903404,Bhopal,Ward-8,23.246815,77.423948,Urban Admin,मेन रोड पर स्पीड ब्रेकर टूट गया है।,In Progress,
+181-2026-00145,2026-10-25 20:47:32,Kiran Bee,8731217271,Bhopal,Ward-12,23.248598,77.413239,PHE,"Tanker maanga tha lekin aaj tak nahi aaya, ghar mein paani khatam hai.",Satisfactory Closed,2026-11-06
+181-2026-00146,2026-10-26 01:35:55,Kamla Singh,8271774490,Vidisha,Ward-13,23.529706,77.806802,Urban Admin,मेन रोड पर स्पीड ब्रेकर टूट गया है।,Satisfactory Closed,2026-11-05
+181-2026-00147,2026-10-26 06:03:39,Sanjay Verma,8858078361,Vidisha,Ward-9,23.517492,77.818207,Urban Admin,मेन रोड पर स्पीड ब्रेकर टूट गया है।,Satisfactory Closed,2026-10-28
+181-2026-00148,2026-10-26 22:11:07,Kiran Singh,9263689702,Raisen,Ward-3,23.34308,77.779719,Urban Admin,"Barish ka paani nali mein nahi ja raha, gali mein bhar gaya hai.",Open,
+181-2026-00149,2026-10-27 07:58:27,Kamla Prajapati,6784473647,Bhopal,Ward-2,23.243537,77.417692,MPPKVVCL,Din mein supply aati hai lekin raat ko 10 baje kat jaati hai.,Satisfactory Closed,2026-11-03
+181-2026-00150,2026-10-27 21:13:54,Harish Solanki,7017426841,Raisen,Ward-13,23.323112,77.782867,Urban Admin,"Sadak par bada gaddha hai, bike wale gir rahe hain.",Open,
+181-2026-00151,2026-10-28 00:53:34,Meena Singh,7693785477,Vidisha,Ward-12,23.512353,77.799488,Urban Admin,"नाली जाम है, सड़क पर गंदा पानी भरा रहता है।",In Progress,
+181-2026-00152,2026-10-28 09:10:09,Salim Rajput,6331739363,Bhopal,Ward-14,23.24452,77.423567,Urban Admin,"Sadak par mitti aur gittar bikhra pada hai, dhool se saans phoolti hai.",In Progress,
+181-2026-00153,2026-10-28 11:21:46,Kamla Ali,6334123281,Raisen,Ward-8,23.346206,77.781705,MPPKVVCL,"Naya connection ke liye apply kiya, teen hafte ho gaye koi update nahi.",Satisfactory Closed,2026-10-29
+181-2026-00154,2026-10-28 13:12:22,Ashok Ali,6869782922,Bhopal,Ward-13,23.274003,77.411066,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Closed,2026-10-29
+181-2026-00155,2026-10-29 02:32:47,Rekha Prajapati,8281685054,Sehore,Ward-11,23.210145,77.08111,Urban Admin,"Barish ka paani nali mein nahi ja raha, gali mein bhar gaya hai.",In Progress,
+181-2026-00156,2026-10-29 07:22:55,Priya Sahu,9859321334,Sehore,Ward-7,23.194736,77.067938,PHE,"Hamare ward mein do din se paani nahi aa raha, subah ki supply band hai.",Unsatisfactory,2026-11-03
+181-2026-00157,2026-10-30 16:29:10,Mohan Rathore,9167014508,Raisen,Ward-13,23.333982,77.786774,MPPKVVCL,"Transformer phat gaya hai, poori line band hai.",Satisfactory Closed,2026-11-10
+181-2026-00158,2026-10-30 17:56:34,Seema Patel,9691251778,Sehore,Ward-8,23.213932,77.086859,PHE,"Handpump ka handle toot gaya hai, log door se paani la rahe hain.",In Progress,
+181-2026-00159,2026-10-30 20:33:08,Kamla Ali,8958887947,Vidisha,Ward-10,23.539253,77.795132,MPPKVVCL,"Pole ki tar spark kar rahi hai, bachche us raaste se jaate hain.",In Progress,
+181-2026-00160,2026-10-31 00:36:36,Aarti Patel,8188888067,Vidisha,Ward-12,23.512269,77.805553,MPPKVVCL,Din mein supply aati hai lekin raat ko 10 baje kat jaati hai.,Satisfactory Closed,2026-11-03
+181-2026-00161,2026-10-31 07:40:02,Dinesh Rathore,9643815614,Bhopal,Ward-15,23.243794,77.400267,PHE,"Handpump ka handle toot gaya hai, log door se paani la rahe hain.",Open,
+181-2026-00162,2026-10-31 14:13:48,Farida Meena,9846022356,Bhopal,Ward-14,23.264738,77.415491,PHE,"मोहल्ले में तीन दिन से पानी नहीं आ रहा, सुबह की सप्लाई बंद है।",Unsatisfactory,2026-11-09
+181-2026-00163,2026-10-31 23:45:02,Harish Meena,7794738347,Vidisha,Ward-3,23.51361,77.815042,PHE,"मोहल्ले में तीन दिन से पानी नहीं आ रहा, सुबह की सप्लाई बंद है।",Open,
+181-2026-00164,2026-11-01 19:31:13,Anita Ali,7312432921,Vidisha,Ward-6,23.535148,77.79285,PHE,"हैंडपंप खराब है, महिलाओं को आधा किलोमीटर दूर जाना पड़ रहा है।",Satisfactory Closed,2026-11-07
+181-2026-00165,2026-11-01 21:26:00,Harish Kushwaha,7100996881,Raisen,Ward-13,23.342209,77.790646,PHE,"Tanker maanga tha lekin aaj tak nahi aaya, ghar mein paani khatam hai.",Satisfactory Closed,2026-11-13
+181-2026-00166,2026-11-02 10:49:40,Dinesh Patel,6182422535,Sehore,Ward-3,23.216607,77.095089,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Satisfactory Closed,2026-11-05
+181-2026-00167,2026-11-02 14:58:50,Sanjay Kushwaha,7753269731,Raisen,Ward-13,23.342781,77.802482,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Open,
+181-2026-00168,2026-11-02 22:13:29,Sunita Khan,7721510702,Vidisha,Ward-14,23.521521,77.814806,PHE,"पानी गंदा आ रहा है, बर्तन में मिट्टी जम रही है।",Satisfactory Closed,2026-11-04
+181-2026-00169,2026-11-03 07:37:49,Nazma Rathore,9175355609,Sehore,Ward-13,23.19519,77.083785,MPPKVVCL,"Naya connection ke liye apply kiya, teen hafte ho gaye koi update nahi.",Open,
+181-2026-00170,2026-11-03 18:28:10,Imran Qureshi,6199488375,Raisen,Ward-6,23.317773,77.788905,PHE,"Handpump ka handle toot gaya hai, log door se paani la rahe hain.",In Progress,
+181-2026-00171,2026-11-04 00:52:10,Ashok Dwivedi,7096520744,Sehore,Ward-11,23.196705,77.076968,Urban Admin,"Gali ki sadak dhas gayi hai, ambulance nahi ghus pa rahi.",Open,
+181-2026-00172,2026-11-04 08:17:00,Shabnam Sharma,9088356159,Bhopal,Ward-12,23.231,77.398,Urban Admin,"Bhopal Ward-12 mein road digging chal rahi hai, sadak beech se khod ke chhod di, gaadi nahi nikal rahi.",In Progress,
+181-2026-00173,2026-11-04 09:25:00,Farida Ali,8846564823,Bhopal,Ward-12,23.23115,77.39855,Urban Admin,"Road digging ke baad Ward-12 ki sadak par khula gaddha hai, raat ko bina light ke accident ka dar.",In Progress,
+181-2026-00174,2026-11-04 10:31:00,Rekha Meena,7994680443,Bhopal,Ward-12,23.2313,77.3991,Urban Admin,Urban Admin ki road digging ne Ward-12 Bhopal ki gali todd di. Mitti aur patthar sadak par pade hain.,In Progress,
+181-2026-00175,2026-11-04 11:32:00,Lata Ahirwar,8777387214,Bhopal,Ward-12,23.23145,77.39965,Urban Admin,Ward-12 Bhopal: road digging ho gayi aur sadak restore nahi hui. School bus atak gayi.,In Progress,
+181-2026-00176,2026-11-04 12:37:00,Kamla Singh,6343320037,Bhopal,Ward-12,23.2316,77.4002,Urban Admin,Road digging se Ward-12 ka rasta band jaisa ho gaya hai. Barricade bhi nahi lagaya.,In Progress,
+181-2026-00177,2026-11-04 13:09:00,Javed Bano,7676320163,Bhopal,Ward-12,23.23175,77.40075,Urban Admin,"Bhopal Ward-12 road digging, pipeline ke upar se sadak khod di gayi hai. Kripya turant bharwayein.",In Progress,
+181-2026-00178,2026-11-04 19:08:20,Ashok Chouhan,9855744431,Sehore,Ward-4,23.199558,77.075759,Urban Admin,"सड़क पर गहरा गड्ढा हो गया है, बच्चे गिर रहे हैं।",In Progress,
+181-2026-00179,2026-11-06 01:58:53,Nazma Meena,8899441715,Sehore,Ward-8,23.194072,77.083801,Urban Admin,"नाली जाम है, सड़क पर गंदा पानी भरा रहता है।",Satisfactory Closed,2026-11-07
+181-2026-00180,2026-11-06 23:32:48,Sanjay Rajput,6318699938,Bhopal,Ward-7,23.259603,77.415373,PHE,"Paani peela aa raha hai, bachchon ko pet ki problem ho rahi hai.",Open,
+181-2026-00181,2026-11-07 03:43:09,Rakesh Rathore,8628900287,Vidisha,Ward-11,23.538533,77.808788,Urban Admin,"Barish ka paani nali mein nahi ja raha, gali mein bhar gaya hai.",In Progress,
+181-2026-00182,2026-11-07 08:11:00,Ashok Joshi,6831727889,Bhopal,Ward-12,23.2312,77.3982,PHE,"Bhopal Ward-12 mein water pipe burst ho gayi hai, sadak par paani bah raha hai aur supply band hai.",Open,
+181-2026-00183,2026-11-07 08:45:00,Farida Dwivedi,7419049663,Bhopal,Ward-12,23.2318,77.4004,PHE,"Kal se water pipe burst hai Ward-12. Sadak par nadi jaise paani, peene ka paani nahi aa raha.",Open,
+181-2026-00184,2026-11-07 09:04:00,Lata Solanki,7149190586,Bhopal,Ward-12,23.23195,77.40095,PHE,"Water pipe burst, main line fat gayi Bhopal Ward-12. Tanker bhi nahi aaya.",Open,
+181-2026-00185,2026-11-07 09:20:00,Kiran Ahirwar,9872774348,Bhopal,Ward-12,23.23135,77.39875,PHE,"Road ke niche se water pipe burst, PHE line fat gayi Ward-12 Bhopal. Colony bina paani.",Open,
+181-2026-00186,2026-11-07 10:31:00,Rakesh Rahim,9143455812,Bhopal,Ward-12,23.2315,77.3993,PHE,"Water pipe burst ho gayi jahan road khodi gayi thi. Ward-12 Bhopal, gharo mein ek boond nahi.",Open,
+181-2026-00187,2026-11-07 11:09:00,Pooja Dangi,7316658760,Bhopal,Ward-12,23.23165,77.39985,PHE,"Ward-12 Bhopal: water pipe burst, gali mein ghutne tak paani. PHE line turant band karein.",Open,
+181-2026-00188,2026-11-07 11:47:54,Harish Solanki,6135290965,Raisen,Ward-9,23.331738,77.804134,MPPKVVCL,"खंभे से तार लटक रही है, बारिश में खतरा है।",Open,
+181-2026-00189,2026-11-07 12:13:00,Bhavna Dangi,6967054668,Bhopal,Ward-12,23.2318,77.4004,PHE,"Kal se water pipe burst hai Ward-12. Sadak par nadi jaise paani, peene ka paani nahi aa raha.",Open,
+181-2026-00190,2026-11-07 13:34:00,Firoz Sen,9346706562,Bhopal,Ward-12,23.23195,77.40095,PHE,"Water pipe burst, main line fat gayi Bhopal Ward-12. Tanker bhi nahi aaya.",Open,
+181-2026-00191,2026-11-07 14:29:00,Mohan Ahirwar,6699016272,Bhopal,Ward-12,23.2312,77.3982,PHE,"Bhopal Ward-12 mein water pipe burst ho gayi hai, sadak par paani bah raha hai aur supply band hai.",Open,
+181-2026-00192,2026-11-07 15:03:00,Shabnam Dangi,8375564641,Bhopal,Ward-12,23.23135,77.39875,PHE,"Road ke niche se water pipe burst, PHE line fat gayi Ward-12 Bhopal. Colony bina paani.",Open,
+181-2026-00193,2026-11-07 15:52:28,Geeta Bano,7053364525,Raisen,Ward-8,23.32532,77.794739,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Satisfactory Closed,2026-11-13
+181-2026-00194,2026-11-07 16:30:00,Sunita Ali,6531003309,Bhopal,Ward-12,23.2315,77.3993,PHE,"Water pipe burst ho gayi jahan road khodi gayi thi. Ward-12 Bhopal, gharo mein ek boond nahi.",Open,
+181-2026-00195,2026-11-07 17:09:00,Rakesh Malviya,9193745299,Bhopal,Ward-12,23.23165,77.39985,PHE,"Ward-12 Bhopal: water pipe burst, gali mein ghutne tak paani. PHE line turant band karein.",Open,
+181-2026-00196,2026-11-07 20:51:31,Mohan Rathore,6361115542,Vidisha,Ward-9,23.531579,77.790434,MPPKVVCL,"Bill bahut zyada aaya hai, meter tezi se ghoom raha hai.",Closed,2026-11-14
+181-2026-00197,2026-11-08 01:17:20,Bhavna Sharma,8766270289,Raisen,Ward-15,23.325084,77.777791,PHE,"पानी गंदा आ रहा है, बर्तन में मिट्टी जम रही है।",In Progress,
+181-2026-00198,2026-11-08 08:48:32,Anil Sen,6329121277,Sehore,Ward-14,23.19634,77.095829,Urban Admin,"सड़क पर गहरा गड्ढा हो गया है, बच्चे गिर रहे हैं।",In Progress,
+181-2026-00199,2026-11-08 18:44:30,Imran Sahu,8419866524,Sehore,Ward-13,23.195404,77.074462,MPPKVVCL,"Transformer phat gaya hai, poori line band hai.",In Progress,
+181-2026-00200,2026-11-09 01:55:12,Pooja Meena,9584282417,Raisen,Ward-7,23.327478,77.772271,Urban Admin,"Sadak par mitti aur gittar bikhra pada hai, dhool se saans phoolti hai.",In Progress,
+181-2026-00201,2026-11-09 10:47:14,Kamla Solanki,8522885158,Sehore,Ward-14,23.210254,77.097985,Urban Admin,"Sadak par mitti aur gittar bikhra pada hai, dhool se saans phoolti hai.",Open,
+181-2026-00202,2026-11-09 20:30:21,Imran Sahu,7054868740,Raisen,Ward-11,23.320062,77.775855,MPPKVVCL,"Kal raat se bijli nahi hai, transformer se aawaz aa rahi thi.",In Progress,
+181-2026-00203,2026-11-09 21:48:24,Seema Rathore,7782639821,Bhopal,Ward-11,23.271857,77.412542,MPPKVVCL,"खंभे से तार लटक रही है, बारिश में खतरा है।",Satisfactory Closed,2026-11-16
+181-2026-00204,2026-11-10 06:23:33,Harish Verma,6238061744,Raisen,Ward-4,23.325085,77.785985,MPPKVVCL,"Naya connection ke liye apply kiya, teen hafte ho gaye koi update nahi.",Unsatisfactory,2026-11-20
+181-2026-00205,2026-11-11 04:57:45,Rakesh Verma,6698720506,Vidisha,Ward-4,23.521834,77.810048,Urban Admin,"Gali ki sadak dhas gayi hai, ambulance nahi ghus pa rahi.",Satisfactory Closed,2026-11-16
+181-2026-00206,2026-11-11 11:51:51,Dinesh Rahim,6491778507,Sehore,Ward-3,23.211992,77.098445,PHE,"Hamare ward mein do din se paani nahi aa raha, subah ki supply band hai.",In Progress,
+181-2026-00207,2026-11-11 14:31:21,Harish Solanki,6648909010,Vidisha,Ward-4,23.533278,77.794823,PHE,"पानी गंदा आ रहा है, बर्तन में मिट्टी जम रही है।",Satisfactory Closed,2026-11-13
+181-2026-00208,2026-11-12 06:31:35,Nazma Sahu,7148628902,Vidisha,Ward-8,23.51471,77.819763,MPPKVVCL,"खंभे से तार लटक रही है, बारिश में खतरा है।",Unsatisfactory,2026-11-13
+181-2026-00209,2026-11-12 21:22:25,Rakesh Ali,6952058527,Bhopal,Ward-11,23.255828,77.408039,PHE,"Water pressure bahut kam hai, tank bhar hi nahi raha.",Satisfactory Closed,2026-11-18
+181-2026-00210,2026-11-13 04:17:20,Naveen Chouhan,6983273158,Bhopal,Ward-7,23.25463,77.418552,MPPKVVCL,"Kal raat se bijli nahi hai, transformer se aawaz aa rahi thi.",Closed,2026-11-23
+181-2026-00211,2026-11-13 09:02:43,Deepak Chouhan,8371478596,Raisen,Ward-1,23.33887,77.778408,Urban Admin,"Barish ka paani nali mein nahi ja raha, gali mein bhar gaya hai.",Satisfactory Closed,2026-11-22
+181-2026-00212,2026-11-13 16:41:49,Aarti Patel,8016315999,Raisen,Ward-11,23.345775,77.782942,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Satisfactory Closed,2026-11-25
+181-2026-00213,2026-11-13 18:01:32,Radha Bano,9337524310,Vidisha,Ward-12,23.542334,77.820154,PHE,"Tanker maanga tha lekin aaj tak nahi aaya, ghar mein paani khatam hai.",In Progress,
+181-2026-00214,2026-11-14 08:01:49,Seema Rahim,8134352408,Vidisha,Ward-6,23.511404,77.809391,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Open,
+181-2026-00215,2026-11-14 09:43:41,Anita Sen,8655494717,Vidisha,Ward-12,23.516411,77.8192,PHE,"Water pressure bahut kam hai, tank bhar hi nahi raha.",Satisfactory Closed,2026-11-18
+181-2026-00216,2026-11-14 20:20:11,Imran Rajput,9095214562,Vidisha,Ward-10,23.516123,77.817301,Urban Admin,"Divider toot gaya hai, raat ko gaadi seedha aa jaati hai.",Satisfactory Closed,2026-11-25
+181-2026-00217,2026-11-15 03:00:53,Shabnam Verma,6249035213,Sehore,Ward-7,23.189347,77.079898,PHE,"मोहल्ले में तीन दिन से पानी नहीं आ रहा, सुबह की सप्लाई बंद है।",In Progress,
+181-2026-00218,2026-11-15 11:51:57,Anita Khan,9363745458,Raisen,Ward-8,23.325282,77.771089,Urban Admin,"Barish ka paani nali mein nahi ja raha, gali mein bhar gaya hai.",Satisfactory Closed,2026-11-23
+181-2026-00219,2026-11-15 23:03:52,Deepak Singh,6074329271,Raisen,Ward-3,23.32489,77.796764,PHE,"मोहल्ले में तीन दिन से पानी नहीं आ रहा, सुबह की सप्लाई बंद है।",In Progress,
+181-2026-00220,2026-11-16 09:47:58,Imran Dangi,9296194311,Raisen,Ward-13,23.32525,77.793828,MPPKVVCL,"मीटर तेज चल रहा है, बिल अचानक दोगुना आ गया।",Open,
+181-2026-00221,2026-11-16 19:30:52,Naveen Thakur,9278755886,Sehore,Ward-13,23.21344,77.081938,Urban Admin,"Gali ki sadak dhas gayi hai, ambulance nahi ghus pa rahi.",Unsatisfactory,2026-11-21
+181-2026-00222,2026-11-16 23:01:55,Suresh Qureshi,9449251925,Raisen,Ward-13,23.325681,77.792524,Urban Admin,"सड़क पर गहरा गड्ढा हो गया है, बच्चे गिर रहे हैं।",Open,
+181-2026-00223,2026-11-17 09:20:36,Prakash Solanki,6324754691,Sehore,Ward-15,23.198408,77.079163,MPPKVVCL,"Naya connection ke liye apply kiya, teen hafte ho gaye koi update nahi.",In Progress,
+181-2026-00224,2026-11-17 12:14:41,Meena Ahirwar,9800025787,Bhopal,Ward-3,23.277003,77.408781,MPPKVVCL,"खंभे से तार लटक रही है, बारिश में खतरा है।",Closed,2026-11-20
+181-2026-00225,2026-11-18 03:12:57,Aarti Bano,6369681645,Bhopal,Ward-7,23.242651,77.406292,Urban Admin,मेन रोड पर स्पीड ब्रेकर टूट गया है।,Unsatisfactory,2026-11-24
+181-2026-00226,2026-11-18 10:55:51,Ghanshyam Joshi,8946474367,Sehore,Ward-8,23.194192,77.067338,MPPKVVCL,"Naya connection ke liye apply kiya, teen hafte ho gaye koi update nahi.",Satisfactory Closed,2026-11-21
+181-2026-00227,2026-11-18 16:57:43,Kamla Meena,6940244550,Sehore,Ward-2,23.212454,77.087668,MPPKVVCL,"खंभे से तार लटक रही है, बारिश में खतरा है।",Closed,2026-11-28
+181-2026-00228,2026-11-19 12:55:11,Geeta Sen,8283644089,Bhopal,Ward-3,23.26004,77.405013,Urban Admin,"सड़क पर गहरा गड्ढा हो गया है, बच्चे गिर रहे हैं।",Satisfactory Closed,2026-11-30
+181-2026-00229,2026-11-20 02:30:42,Kiran Prajapati,9650618091,Vidisha,Ward-13,23.516169,77.792636,PHE,"Tanker maanga tha lekin aaj tak nahi aaya, ghar mein paani khatam hai.",In Progress,
+181-2026-00230,2026-11-20 04:11:38,Suresh Khan,8447962757,Bhopal,Ward-12,23.257182,77.410102,PHE,"हैंडपंप खराब है, महिलाओं को आधा किलोमीटर दूर जाना पड़ रहा है।",In Progress,
+181-2026-00231,2026-11-20 19:11:00,Abdul Singh,9139718707,Sehore,Ward-2,23.218021,77.07104,Urban Admin,"Sadak par mitti aur gittar bikhra pada hai, dhool se saans phoolti hai.",Satisfactory Closed,2026-11-23
+181-2026-00232,2026-11-21 01:01:37,Prakash Malviya,8342661797,Raisen,Ward-12,23.321047,77.799717,Urban Admin,"Barish ka paani nali mein nahi ja raha, gali mein bhar gaya hai.",Unsatisfactory,2026-11-28
+181-2026-00233,2026-11-21 05:51:21,Imran Bano,6715969664,Raisen,Ward-9,23.338832,77.789009,Urban Admin,"सड़क पर गहरा गड्ढा हो गया है, बच्चे गिर रहे हैं।",Open,
+181-2026-00234,2026-11-21 19:25:20,Imran Rajput,9277901043,Sehore,Ward-4,23.186015,77.10051,Urban Admin,"सड़क पर गहरा गड्ढा हो गया है, बच्चे गिर रहे हैं।",Satisfactory Closed,2026-11-24
+181-2026-00235,2026-11-22 05:37:37,Sanjay Prajapati,8667116845,Vidisha,Ward-12,23.518695,77.799012,Urban Admin,"नाली जाम है, सड़क पर गंदा पानी भरा रहता है।",In Progress,
+181-2026-00236,2026-11-22 12:29:59,Deepak Sen,8590599293,Bhopal,Ward-13,23.27777,77.402499,MPPKVVCL,"Transformer phat gaya hai, poori line band hai.",Closed,2026-11-25
+181-2026-00237,2026-11-22 19:39:16,Harish Prajapati,9262849877,Sehore,Ward-2,23.203215,77.079284,MPPKVVCL,"मीटर तेज चल रहा है, बिल अचानक दोगुना आ गया।",Open,
+181-2026-00238,2026-11-23 00:38:07,Kiran Sen,9996507527,Raisen,Ward-14,23.339817,77.780662,PHE,"Handpump ka handle toot gaya hai, log door se paani la rahe hain.",Open,
+181-2026-00239,2026-11-23 01:53:00,Dinesh Ali,6100225579,Bhopal,Ward-2,23.271174,77.426069,MPPKVVCL,"Transformer phat gaya hai, poori line band hai.",Unsatisfactory,2026-11-29
+181-2026-00240,2026-11-24 06:44:01,Mohan Prajapati,7903494466,Vidisha,Ward-5,23.530557,77.808578,Urban Admin,"Sadak par bada gaddha hai, bike wale gir rahe hain.",In Progress,
+181-2026-00241,2026-11-24 07:23:15,Javed Bano,6385977034,Sehore,Ward-6,23.189173,77.094812,Urban Admin,"Sadak par bada gaddha hai, bike wale gir rahe hain.",Satisfactory Closed,2026-12-03
+181-2026-00242,2026-11-24 07:28:53,Radha Solanki,9120750110,Bhopal,Ward-4,23.266032,77.422449,Urban Admin,"नाली जाम है, सड़क पर गंदा पानी भरा रहता है।",Unsatisfactory,2026-11-28
+181-2026-00243,2026-11-24 09:27:22,Harish Bano,9765277584,Vidisha,Ward-5,23.519951,77.81821,Urban Admin,"सड़क पर गहरा गड्ढा हो गया है, बच्चे गिर रहे हैं।",Open,
+181-2026-00244,2026-11-25 19:17:39,Meena Khan,7678377701,Vidisha,Ward-6,23.535822,77.802352,Urban Admin,"Gali ki sadak dhas gayi hai, ambulance nahi ghus pa rahi.",Satisfactory Closed,2026-12-04
+181-2026-00245,2026-11-26 05:09:19,Radha Dangi,6793271040,Raisen,Ward-8,23.339873,77.805888,MPPKVVCL,"मीटर तेज चल रहा है, बिल अचानक दोगुना आ गया।",Unsatisfactory,2026-12-02
+181-2026-00246,2026-11-27 03:31:52,Javed Kushwaha,6277063242,Vidisha,Ward-10,23.537787,77.818479,Urban Admin,"Sadak par bada gaddha hai, bike wale gir rahe hain.",Open,
+181-2026-00247,2026-11-27 03:47:47,Nazma Kushwaha,6030756220,Vidisha,Ward-6,23.512763,77.81794,Urban Admin,"Barish ka paani nali mein nahi ja raha, gali mein bhar gaya hai.",Open,
+181-2026-00248,2026-11-27 06:50:52,Lata Verma,7619906234,Vidisha,Ward-15,23.537538,77.80497,MPPKVVCL,"मीटर तेज चल रहा है, बिल अचानक दोगुना आ गया।",Closed,2026-11-29
+181-2026-00249,2026-11-27 15:32:52,Geeta Kushwaha,7926142939,Bhopal,Ward-15,23.244577,77.427921,Urban Admin,"Sadak par bada gaddha hai, bike wale gir rahe hain.",Open,
+181-2026-00250,2026-11-28 15:01:36,Mohan Sharma,6471138267,Vidisha,Ward-11,23.509376,77.819759,Urban Admin,"Gali ki sadak dhas gayi hai, ambulance nahi ghus pa rahi.",Satisfactory Closed,2026-11-30
