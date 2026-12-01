@@ -22,3 +22,17 @@ def test_pipeline_k_anonymity():
 def test_zombie_reemergence_metric():
     result = engine.run()
     assert 0.0 <= result["zombie_reemergence_pct"] <= 100.0
+def test_field_proof_ai_watermark_detection():
+    import io
+    import app
+
+    fake_file = io.BytesIO(b"\x89PNG\r\n\x1a\n...SYNTHID_WATERMARK_DATA...")
+    fake_file.type = "image/png"
+    is_auth, reason = app.verify_field_proof(fake_file)
+    assert is_auth is False
+    assert "SYNTHID" in reason
+
+    real_file = io.BytesIO(b"\xff\xd8\xff\xe1...CANON_CAMERA_FIELD_PHOTO...")
+    real_file.type = "image/jpeg"
+    is_auth_real, _ = app.verify_field_proof(real_file)
+    assert is_auth_real is True
